@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "repository": "world-law-us-08",
+  "country": "US",
+  "asOf": "2026-12-15T21:36:31.510659+00:00",
+  "counts": {
+    "distinctCodeSections": 2973,
+    "distinctSourceIdentifiers": 2973,
+    "sourceSnapshotRecords": 2973,
+    "sourceTitlePackages": 1,
+    "codeTitlePackages": 1,
+    "appendixPackages": 0,
+    "compiledActSections": 0,
+    "federalCourtRules": 0,
+    "localNormativeBodyDocuments": 2973,
+    "sourceExcerptDocuments": 0,
+    "tableExcerptDocuments": 0,
+    "figureExcerptDocuments": 0,
+    "localLawDocuments": 2973,
+    "localHtmlPages": 2984,
+    "sitemapUrls": 2984,
+    "immutableReleaseSitemapURLs": 2978,
+    "sourcePositionOmissions": 5877
+  },
+  "immutableReleaseDirectories": [
+    {
+      "base": "https://nanalab.kr/world-law-us-08/source-releases/us-title42-pl119-154-20261216-batch4/",
+      "sitemapURL": "https://nanalab.kr/world-law-us-08/source-releases/us-title42-pl119-154-20261216-batch4/sitemap.xml",
+      "directoryHTMLPaths": {
+        "ko": "source-releases/us-title42-pl119-154-20261216-batch4/index.html",
+        "en": "source-releases/us-title42-pl119-154-20261216-batch4/en/index.html",
+        "zh": "source-releases/us-title42-pl119-154-20261216-batch4/zh/index.html",
+        "es": "source-releases/us-title42-pl119-154-20261216-batch4/es/index.html"
+      },
+      "sourceSnapshots": 2973,
+      "codeSectionSnapshots": 2973,
+      "compiledActSections": 0,
+      "federalCourtRules": 0,
+      "sitemapURLs": 2978
+    }
+  ],
+  "sourceFamily": "OLRC-USLM-nonpositive-law-code-sections",
+  "sourceScope": "Verified original English statutory wording from the official OLRC non-positive-law Title42 compilation Online@119-154. Each admitted own body, printed number/heading and supplied legislative source credit independently matches the actual linked official HTML. This title is not asserted enacted as one positive-law title. Preserve provided underlying dates and credits separately from the release-point date, XML creation and retrieval; no individual commencement or present force is certified. Only federal legislative wording and factual identification are approved for government-text reuse under17USC105 and the scoped official-source evidence. Government hosting does not license private standards, contractual data, assigned copyrights, faculty/contractor works, illustrations or editorial additions. Keyword/structure/media/legacy-credit/mismatch/history/dedup cases remain pending outside this batch. Notes, factual credits and navigation are excluded from the statutory body at marked source positions; supplied credits remain separately displayed. Figures,tables and formulas are excluded under the text-only policy; none occur within these admitted normative bodies. No missing text is reconstructed. The unmodified complete official archive stays private because its omitted/unreviewed material is outside this approval; link its official URL and record its complete hashes. Existing originals and histories stay unchanged. No national completeness,indexing,human legal-review or individual-rights guarantee.",
+  "humanLegalReview": false,
+  "currentLegalForceCertified": false,
+  "allUserRequiredPublisherIntegrations": true,
+  "rawArchivePublished": false,
+  "expandedXMLPublished": false
+}
