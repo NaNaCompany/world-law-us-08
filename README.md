@@ -6,3 +6,8 @@ This partition contains only2973 newly verified original English Code section sn
 
 Build:python -B scripts/build_site.py
 Validate:python -B scripts/validate_site.py [unmodified official title42 ZIP]
+
+
+## 2026-12-16 — Verified original Title43 candidate
+
+1172 new original English federal Code section snapshots with1778096nonwhitespacebodycharacters,40440retainedleaves,2208markedsource-positionomissions and11720privatecorruptionsrejected. All1184nonemptycandidates observed;1174directliteral matches,3same-request403recoveries,4source-boundcitation-presentationreviews,2explicitpartialreproductionswith5tablesomitted,and1pinnedheadingfootnotereview. All source/legal wording is unchanged. The12separate original-omission or existing-wording context cases remain pending and are not counted. Earlier2973Title42originals and2979immutableHTML/5964files stay byte-identical;originalbuilder/validator will replay in exact archived scope with the prior officialZIP. Source publication requires measured unchanged700000000B/95000000Bguards,complete both-ZIP reprojection,publisher/canonical/links/maps checks,exactPages/fullHTTP andparent/mainintegration. No whole-title enactment,current-force,individual commencement,national completeness,humanreview orindexing guarantee. Full source archives stay private.
