@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "label": "us-title48-pl119-154-20261216-batch1",
+  "codeTitle": 48,
+  "catalogPath": "catalog-shards/us-title48-pl119-154-20261216-batch1.json",
+  "catalogSha256": "36fb57ba185315daa114c00d56c1ba685b04b9a1d7599d515a67c8ff73406b66",
+  "catalogBytes": 5366134,
+  "sourceReleasePath": "source-releases/us-title48-pl119-154-20261216-batch1/",
+  "sourceSnapshots": 382,
+  "distinctRetainedBodyHashes": 381,
+  "newWordingsNotPreviouslyInUSDirectory": 380,
+  "sourceXMLSha256": "e5da74f4b0ef6596877a5a92c3ecd68f5726c82c54f65b01a9757705fdb861dd",
+  "sourceArchiveSha256": "da58c67db4363f8aa4b5e696c6c161a4b517d8ca690a4a9414bf7c839aac5b6d",
+  "sourceArchiveURL": "https://uscode.house.gov/download/releasepoints/us/pl/119/154/xml_usc48@119-154.zip",
+  "sourceXMLMember": "usc48.xml",
+  "sourceXMLCreatedMetadata": "2026-04-17T11:19:16",
+  "sourceReuseScope": "Verified original English federal legal wording and factual identification from OLRC Title48 Online@119-154; positiveLaw=no,XML creation2026-04-17T11:19:16. All383 nonempty own Code contexts matched their official heading,body andcredit:378 direct,3 unchanged-request transient403 recoveries,and2 exact source-bound citation-display comparisons;original punctuation unchanged.382 full text records retain381 body hashes and380 wordings new to the checked US directory. One same-law cross-classification links one full body;three independent appropriation contexts repeat wording butretain different legislation andscope. Seventeen private-material and81 constitutional,treaty,compact,organic-act orcharter contexts were individually classified;only the matched federal enactments are reproduced,no outside agreements,reports,private charters,UN/OAS publications orprotected assets. Eleven Revised Statutes credits remain exact,nine are unlinked andno URLs ordates are invented. One heading date element is preserved exactly. Four sources retain11original Omitted labels;two ordinary criminal-jurisdiction uses are not source omissions. Known item/level vocabulary,hierarchy,attributes andsource strings remain exact. Notes,figures,tables andformulas are excluded at marked source positions;no normative media occurs. Source credits,XML creation,release-point and retrieval dates remain separate. Raw ZIP/XML private. No whole-title enactment,individual commencement,current-force,national completeness,human review orindexing guarantee.",
+  "rendererScript": "scripts/source_projection_us_title48.py",
+  "rendererSha256": "23aaaa41ffa4db064f384ce4c8aa3b3177bb75f1c5dc078f345f458be08c060f",
+  "pinsSha256": "1e41efb7316b843d1643e55a8bb7e4655e3c18f35e2b4edaf7fb8a9bdd438a8f",
+  "retainedLeaves": 15577,
+  "sourcePositionOmissions": 755,
+  "bodyNonWhitespaceCharacters": 698990,
+  "positiveLawMetadata": "no",
+  "sourceBoundURLAliases": 7,
+  "privateCorruptionsRejected": 3820,
+  "navigationAliases": [
+    {
+      "sourceIdentifier": "/us/usc/t48/s1574–1",
+      "sourceSnapshotIdentityKey": "/us/usc/t48/s1574–1|92bddb1c96b3f1f87472bbb7711e3cac87b03c95d60cd74dcf34f5424841f460",
+      "sourceSubtreeXMLSha256": "92bddb1c96b3f1f87472bbb7711e3cac87b03c95d60cd74dcf34f5424841f460",
+      "sourceXPath": "/uscDoc[1]/main[1]/title[1]/chapter[13]/subchapter[3]/section[5]",
+      "ownHeading": " Applicability of laws referred to in section 502(a)(1) of Covenant to Establish a Commonwealth of the Northern Mariana Islands",
+      "ownSourceCredit": "(Pub. L. 95–134, title IV, § 403, Oct. 15, 1977, 91 Stat. 1163; Pub. L. 95–135, § 1, Oct. 15, 1977, 91 Stat. 1166; Pub. L. 108–173, title IX, § 900(e)(7), Dec. 8, 2003, 117 Stat. 2374.)",
+      "sourceContext": [
+        {
+          "qualifiedTag": "{http://xml.house.gov/schemas/uslm/1.0}title",
+          "sourceIdentifier": "/us/usc/t48",
+          "sourceNodeID": "idcf430504-3a70-11f1-9e44-df1065572ea0",
+          "heading": "TERRITORIES AND INSULAR POSSESSIONS",
+          "number": "Title 48—"
+        },
+        {
+          "qualifiedTag": "{http://xml.house.gov/schemas/uslm/1.0}chapter",
+          "sourceIdentifier": "/us/usc/t48/ch12",
+          "sourceNodeID": "idcf7c3e17-3a70-11f1-9e44-df1065572ea0",
+          "heading": "VIRGIN ISLANDS [1954]",
+          "number": "CHAPTER 12—"
+        },
+        {
+          "qualifiedTag": "{http://xml.house.gov/schemas/uslm/1.0}subchapter",
+          "sourceIdentifier": "/us/usc/t48/ch12/schIII",
+          "sourceNodeID": "idcf7eae56-3a70-11f1-9e44-df1065572ea0",
+          "heading": "LEGISLATIVE BRANCH",
+          "number": "SUBCHAPTER III—"
+        }
+      ],
+      "sourceCreditReferences": [
+        {
+          "text": "Pub. L. 95–134, title IV, § 403",
+          "attributes": {
+            "href": "/us/pl/95/134/tIV/s403"
+          }
+        },
+        {
+          "text": "91 Stat. 1163",
+          "attributes": {
+            "href": "/us/stat/91/1163"
+          }
+        },
+        {
+          "text": "Pub. L. 95–135, § 1",
+          "attributes": {
+            "href": "/us/pl/95/135/s1"
+          }
+        },
+        {
+          "text": "91 Stat. 1166",
+          "attributes": {
+            "href": "/us/stat/91/1166"
+          }
+        },
+        {
+          "text": "Pub. L. 108–173, title IX, § 900(e)(7)",
+          "attributes": {
+            "href": "/us/pl/108/173/tIX/s900/e/7"
+          }
+        },
+        {
+          "text": "117 Stat. 2374",
+          "attributes": {
+            "href": "/us/stat/117/2374"
+          }
+        }
+      ],
+      "sourcePage": "https://uscode.house.gov/us/usc/119-154/t48/s1574-1/",
+      "officialHTMLSha256": "8e1faacd5e2af1273c70b50083bcbd51919bf6c2e41c22188495bd8261ad8e60",
+      "relationship": "cross-classified-same-legislative-provision",
+      "representativeSourceIdentifier": "/us/usc/t48/s1421q–1",
+      "sameUnderlyingActSectionAndBody": true,
+      "newLegalWordingCounted": false,
+      "newFullBodyPageRequired": false,
+      "navigationLabel": "Same underlying Public Law95-134 section403, amendments,heading and body; cross-classified Guam/Virgin Islands provision. Link the verified full text once.",
+      "title": "48 U.S.C. §1574–1 — Applicability of laws referred to in section 502(a)(1) of Covenant to Establish a Commonwealth of the Northern Mariana Islands",
+      "targetCanonicalURL": "https://nanalab.kr/world-law-us-08/world-laws/us-usc-t48-s1421q-1-pl119-154-e5da74f4b0ef.html"
+    }
+  ],
+  "sameWordingContextDocuments": 3,
+  "additionalContextsBeyondWordingHashes": 2,
+  "sourceOwnedOmissionDocuments": 4,
+  "sourceOwnedOmittedMarkers": 11,
+  "partialTextSourceCount": 0,
+  "normativeTablesOmittedAtSourcePositions": 0,
+  "sourceReviewSha256": "ce0863b3b2f33cdc4ceadb16814c0d63a5caf49cf89925be2084a30cba84505e"
+}
