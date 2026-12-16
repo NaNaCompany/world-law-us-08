@@ -1,0 +1,129 @@
+{
+  "passed": true,
+  "checkedAt": "2026-12-16T00:41:26.445726+00:00",
+  "sourceXMLSha256": "cfd0a3841d6fd5ffba729782cb61bb7fd63cb9ae33b3857f86e098f9a0d2d0ad",
+  "privateSourcesProjected": 349,
+  "distinctOwnCodeIdentifiers": 349,
+  "distinctRetainedBodyHashes": 349,
+  "newWordingsNotPreviouslyInUSDirectory": 349,
+  "newBodyNonWhitespaceCharacters": 392232,
+  "retainedLeaves": 10602,
+  "sourcePositionOmissions": 721,
+  "negativeCasesRejected": 3490,
+  "allActualSourceOmissionPartitionsChecked": true,
+  "allOwnOfficialBodyHeadingCreditMatched": true,
+  "originalSourceOrExistingRepositoriesChanged": false,
+  "normativeMedia": 0,
+  "sourceBoundURLAliases": 0,
+  "pinnedRendererSha256": "3bca1b126ee4aae253c8a6e65bca89c2d9ae558785219e802b87aefed85a7297",
+  "pinsSha256": "c6433390223eeebe8388e91a526d6681bac059cad12d15b4fec12f13bcc95de9",
+  "newPublicPages": 0,
+  "scope": "Original English Title44 positive-law Code snapshots fromOLRC Online@119-154. Positive-lawstatus is a source/codification property,not a claim that this portal is an authoritative promulgation,contains the entire unabridged title,or certifies current force or individual commencement. Only independently matched retained federal legislative wording and factual identification canbe approved;outside publications,nautical products,data assets,Presidential records,private standards,licence instruments andarchival works are not imported or blanket-licensed. Preserve all source words,provided dates,credits andsource-position omission notices.",
+  "rightsSources": [
+    {
+      "url": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+      "resolvedURL": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+      "status": 200,
+      "bytes": 26149,
+      "sha256": "63a3e593138f21189461a4a20a8bb86ad726e551e975cdecdbbb6fb02cd106e3",
+      "startedAt": "2026-12-16T00:33:10.619439+00:00",
+      "retrievedAt": "2026-12-16T00:33:11.125297+00:00",
+      "headers": {
+        "Content-Type": "text/html",
+        "Last-Modified": "Mon, 07 Dec 2026 21:21:14 GMT",
+        "ETag": "\"0816de39086dd1:0\""
+      }
+    },
+    {
+      "url": "https://uscode.house.gov/about_code.html",
+      "resolvedURL": "https://uscode.house.gov/about_code.html",
+      "status": 200,
+      "bytes": 8317,
+      "sha256": "bb10d67dc6841c7ed50e99a7df3c8dea4b544421cd773f7f0e14831c6f68010b",
+      "startedAt": "2026-12-16T00:33:11.128888+00:00",
+      "retrievedAt": "2026-12-16T00:33:11.501511+00:00",
+      "headers": {
+        "Content-Type": "text/html",
+        "Last-Modified": "Mon, 07 Dec 2026 21:21:40 GMT",
+        "ETag": "\"0caecf29086dd1:0\""
+      }
+    },
+    {
+      "url": "https://www.govinfo.gov/about/policies",
+      "resolvedURL": "https://www.govinfo.gov/about/policies",
+      "status": 200,
+      "bytes": 64169,
+      "sha256": "d9e3a2f1cb4486ab4ecc4eff640f94f9a9bb8655ca71ff00694b236e7011ad1c",
+      "startedAt": "2026-12-16T00:33:11.503587+00:00",
+      "retrievedAt": "2026-12-16T00:33:11.934709+00:00",
+      "headers": {
+        "Content-Type": "text/html",
+        "Last-Modified": "Tue, 15 Dec 2026 20:28:05 GMT"
+      }
+    },
+    {
+      "url": "https://uscode.house.gov/us/usc/119-154/t1/s204/",
+      "resolvedURL": "https://uscode.house.gov/us/usc/119-154/t1/s204/",
+      "status": 200,
+      "bytes": 17187,
+      "sha256": "15a51c8f84fe9fb05925527c7b8ed2a2bc658d44066f9648ca10058e97cc6109",
+      "startedAt": "2026-12-16T00:33:11.942595+00:00",
+      "retrievedAt": "2026-12-16T00:33:12.315278+00:00",
+      "headers": {
+        "Content-Type": "text/html",
+        "Last-Modified": "Mon, 07 Dec 2026 21:21:00 GMT",
+        "ETag": "\"04615db9086dd1:0\""
+      }
+    },
+    {
+      "url": "https://uscode.house.gov/codification/legislation.html",
+      "resolvedURL": "https://uscode.house.gov/codification/legislation.html",
+      "status": 200,
+      "bytes": 20027,
+      "sha256": "9ba804c5615a3671d758c344c9104e427ae6ebe1b9f4268a71805baa7fe8a426",
+      "startedAt": "2026-12-16T00:34:53.058601+00:00",
+      "retrievedAt": "2026-12-16T00:34:53.351504+00:00",
+      "headers": {
+        "Content-Type": "text/html",
+        "Last-Modified": "Mon, 07 Dec 2026 21:21:40 GMT",
+        "ETag": "\"0caecf29086dd1:0\""
+      }
+    },
+    {
+      "url": "https://uscode.house.gov/detailed_guide.html",
+      "resolvedURL": "https://uscode.house.gov/detailed_guide.html",
+      "status": 200,
+      "bytes": 47992,
+      "sha256": "edba8f962107156efcea6754f595b9b13664a86685763514614d9e2d1d16e893",
+      "startedAt": "2026-12-16T00:34:53.355631+00:00",
+      "retrievedAt": "2026-12-16T00:34:53.463567+00:00",
+      "headers": {
+        "Content-Type": "text/html",
+        "Last-Modified": "Mon, 07 Dec 2026 21:21:40 GMT",
+        "ETag": "\"0caecf29086dd1:0\""
+      }
+    },
+    {
+      "url": "https://uscode.house.gov/browse.html",
+      "resolvedURL": "https://uscode.house.gov/browse.html",
+      "status": 200,
+      "bytes": 27293,
+      "sha256": "92ecc5595a68ece1203cd8ead593f864b4d9138967e749640da0a4651f954514",
+      "startedAt": "2026-12-16T00:34:53.471357+00:00",
+      "retrievedAt": "2026-12-16T00:34:53.521633+00:00",
+      "headers": {
+        "Content-Type": "text/html",
+        "Last-Modified": "Mon, 07 Dec 2026 21:21:40 GMT",
+        "ETag": "\"0caecf29086dd1:0\""
+      }
+    }
+  ],
+  "machineTranslatedBodies": 0,
+  "rawArchiveCopied": false,
+  "expandedXMLCopied": false,
+  "sourceArchiveURL": "https://uscode.house.gov/download/releasepoints/us/pl/119/154/xml_usc44@119-154.zip",
+  "sourceArchiveSha256": "90bbce53413b9c9f507be331f5bc70ca7a9f21fc59b93a3dafc06f2827a6ddcb",
+  "sourceXMLBytes": 2884414,
+  "sourceXMLMember": "usc44.xml",
+  "humanLegalReview": false
+}

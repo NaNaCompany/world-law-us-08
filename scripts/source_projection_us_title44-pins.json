@@ -1,0 +1,2102 @@
+{
+  "schemaVersion": 1,
+  "renderer": "uslm-section-text-v44-title44",
+  "sourceXMLSha256": "cfd0a3841d6fd5ffba729782cb61bb7fd63cb9ae33b3857f86e098f9a0d2d0ad",
+  "records": [
+    {
+      "sourceTreeSha256": "faf3f4d07a3065dad29c67bcc21349264661d625f5086dc3cab20be7778c42b2",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s101|b7c7d9b9016de4e9a9abe7a834e742ce029daa81ec1e97cdb0c559fc62ccff07",
+      "sourceIdentifier": "/us/usc/t44/s101",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s101/"
+    },
+    {
+      "sourceTreeSha256": "469c90d11a58f2ddc2603df9cb83e9db666472293c9b57025bf8e0cf554980ce",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s102|0249a33729fb8950c546af6c5c81178f422318b144bbec8e9bbc87595e5e58aa",
+      "sourceIdentifier": "/us/usc/t44/s102",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s102/"
+    },
+    {
+      "sourceTreeSha256": "921f0d980165c87cb8d40778c2a79b5afd583c4a0f0c59bedea5c78c68c2f9e7",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s103|9246cac6f7f70ece832877e55c4258aafdd9a43af2e4fdd1429740f7f205a920",
+      "sourceIdentifier": "/us/usc/t44/s103",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s103/"
+    },
+    {
+      "sourceTreeSha256": "594fb5b87d3aeebbbc6246c7d8bab28bd248190c5bef62bae054529991e9f807",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s301|38e7916bf41762a5ae790470ded850e27d24af33a3342418992f658e96e9ff27",
+      "sourceIdentifier": "/us/usc/t44/s301",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s301/"
+    },
+    {
+      "sourceTreeSha256": "82f9cc90a4306798ca0e5a9fb897283afcde1f6fa8730cc71a14e69115808952",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s302|23a2aa609fc8e411bc53231420b7a75a3c331468289847adc4e0129b39d7d526",
+      "sourceIdentifier": "/us/usc/t44/s302",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s302/"
+    },
+    {
+      "sourceTreeSha256": "93dc709bb838394e858f50b490fba9fe88bd13e0d29384d7bbd9c47d71f7a5f4",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s303|23020e241d03e9088520ecbab90c4f7904e7b6849aed96f9fe10bc0cb39e772c",
+      "sourceIdentifier": "/us/usc/t44/s303",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s303/"
+    },
+    {
+      "sourceTreeSha256": "cb80a635878a996f727d9ca27af8a7900802124f9a19f2d3a9aff2edd9250161",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s304|51e8109d458fe0daf4bac4dd0e6fc463cc9c0bb8e3da5400e2fcedbc09ec9e68",
+      "sourceIdentifier": "/us/usc/t44/s304",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s304/"
+    },
+    {
+      "sourceTreeSha256": "ad0b8b9f24d94763575ec4db94ffb6b4f0535ccaee8a609e41893e5f6d06be84",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s305|bb67425d7b8949742763f6504705ee942b4d19e045488a285655745a38c32eae",
+      "sourceIdentifier": "/us/usc/t44/s305",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s305/"
+    },
+    {
+      "sourceTreeSha256": "e1e544aea2e8b8fa49a6f91dd5db4980875b67a9f9bf62601f13857ed9b78e09",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s306|b5db783b46c3895a8f6d1b5e4595de89b6c7d3f199b7cc7f6c12f724ed9511f0",
+      "sourceIdentifier": "/us/usc/t44/s306",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s306/"
+    },
+    {
+      "sourceTreeSha256": "d62a851516969061a652260bafcb22e5db663917c52f283cd8a67d7d470455f3",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s307|b534fe32b54c0e34c30a0dc250e0317099838e0e195fa0c1b1548687fb766ae6",
+      "sourceIdentifier": "/us/usc/t44/s307",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s307/"
+    },
+    {
+      "sourceTreeSha256": "1ec9638df78b6a3310f17c0f0ac09060d9e702a06d4ba7bdd7f461a1c1275b9f",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s308|1c70b8509d27a95c37ac5e91ffe2f5402d31669c23a32f98d470d164e4108afb",
+      "sourceIdentifier": "/us/usc/t44/s308",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s308/"
+    },
+    {
+      "sourceTreeSha256": "00dbb2aad6e4a352714a26e5e34a139bb677b8e504f036edfd015e1e57c12665",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s309|69e8e4e0f43cd8d6e6426ac4284edce551f46c1832a26910e2cd8469c66db597",
+      "sourceIdentifier": "/us/usc/t44/s309",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s309/"
+    },
+    {
+      "sourceTreeSha256": "53eb5dc86ebd04c6f9cce1d1d9e48ae6996401b040f23a963edb60f76279b3cc",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s310|f60aa845504fcf7e5e0158a8b4b9158755819d10a09e86cf078aa5c869f92daa",
+      "sourceIdentifier": "/us/usc/t44/s310",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s310/"
+    },
+    {
+      "sourceTreeSha256": "9a654e146a5acd4da9b27c34ecc916d0a3d514f39791635fbefa05b3b5a1fe02",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s311|87eb4b02ddc4a2b248b4cac54e4789a593f982fee1bda83fec077d75b57ef50d",
+      "sourceIdentifier": "/us/usc/t44/s311",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s311/"
+    },
+    {
+      "sourceTreeSha256": "feaa3ca7e31d2b913279ad2ba38aa86e7da592390011fcf73123ce49dff8cb32",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s312|fa39d5024d5d73bce3926d20272c08a53531bd80124e797d4d6357a1f9f4ea57",
+      "sourceIdentifier": "/us/usc/t44/s312",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s312/"
+    },
+    {
+      "sourceTreeSha256": "78befd6db56008b84b9017e318c51497a42a83515743c1a7319329ea1ee9e893",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s313|34db6e67fbf954a043c2878d6a821e08f435d733b8c2e99b60363b8e4e838352",
+      "sourceIdentifier": "/us/usc/t44/s313",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s313/"
+    },
+    {
+      "sourceTreeSha256": "fa0a78010f92ddcf3b04db39de1324f4223a725e872b1d2f93799bcf11177879",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s314|f35fe19529e83b482080c9983717657fd7376a46527c92b94036fb850f80d8f3",
+      "sourceIdentifier": "/us/usc/t44/s314",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s314/"
+    },
+    {
+      "sourceTreeSha256": "263c434a35ae2457de0b05bfdc428f06adee3ea3820673c58e495b237ee3a2bc",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s315|bdc27363b9a0bded93a38e6ab1b89a7505548cc44fdbfa4f8210f840acee62c9",
+      "sourceIdentifier": "/us/usc/t44/s315",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s315/"
+    },
+    {
+      "sourceTreeSha256": "631a808cca7b791089061b9d17816b8ebdeb87911b4d2dc88cde9fd1f81d532f",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s316|37c263676f12dbb0665508f60a49a28ae9690a8624df5695c3afa4a844d7a356",
+      "sourceIdentifier": "/us/usc/t44/s316",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s316/"
+    },
+    {
+      "sourceTreeSha256": "c18594d8c88fa06405f74abafb314a6e5e4b49ba3e7b42334c520c2a1a65590b",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s317|09526af284044fb2fa4aa7aa094c74d6c81afd04afe6701e8f6364280179790c",
+      "sourceIdentifier": "/us/usc/t44/s317",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s317/"
+    },
+    {
+      "sourceTreeSha256": "964c95c91e464480dbc1c6a2cbfa36230cd537c72aed65bdc748f1a2776ab648",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s318|482b8f578abd09734aa90bc93acdfa81c830a50b103bbac531357e23744b40dc",
+      "sourceIdentifier": "/us/usc/t44/s318",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s318/"
+    },
+    {
+      "sourceTreeSha256": "43d29208befcc6b97e06d8928ba8f4619b1ba123d96178d3e34cad45a1ed78c6",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s501|38bc6f6470b0002c4640322b8f20b34f7b0e78f915e1853cdcef5c13a8c22776",
+      "sourceIdentifier": "/us/usc/t44/s501",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s501/"
+    },
+    {
+      "sourceTreeSha256": "f71bdaef259b74314b337e4ba4cde5a28e15a191eee7905d2416305a6a0d82d1",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s502|5009b3cc3ed347d0366ac49f0999936465f69991a1d973819a28861f97c60339",
+      "sourceIdentifier": "/us/usc/t44/s502",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s502/"
+    },
+    {
+      "sourceTreeSha256": "b9f6aee74124e306779f5316a149ed971e57101c1d9bd644a793b6cb3c7fb04c",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s503|0e7943f1b6ef0dda47cd14d89699374ba355fc15981a073a362cc81e04855491",
+      "sourceIdentifier": "/us/usc/t44/s503",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s503/"
+    },
+    {
+      "sourceTreeSha256": "69c93108228f005964535b6a78831a9c6dfc082897715b65e0a8161a81cc4e2e",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s504|94d4165d71a21c3eefe902629636d702ce8ad9a0e41e77d49c8a8fa50239e4a2",
+      "sourceIdentifier": "/us/usc/t44/s504",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s504/"
+    },
+    {
+      "sourceTreeSha256": "9a84343b54eab86060bc9af5c8a48ca4f26d683c9b7ed8935d60f6864df98598",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s505|0618396f5783e908308a8ac56566cde88af9b08301a9d1d34a163b897546d3c8",
+      "sourceIdentifier": "/us/usc/t44/s505",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s505/"
+    },
+    {
+      "sourceTreeSha256": "0d855141644527485dd7c4ca143e246745798d7f70950dfd07e30548f924b486",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s506|d7ae376e357e558ada965880244f5b5ec22ae6bec6a898d11cb1479800196df3",
+      "sourceIdentifier": "/us/usc/t44/s506",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s506/"
+    },
+    {
+      "sourceTreeSha256": "3666850d97726648895e9bbb20a9f179408a32cdac3251e2df5ff17c2901a9d8",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s507|7549e77e4989ffe9f3dcac471dc8b5e1e2673a1a386954e0649276b323de2a59",
+      "sourceIdentifier": "/us/usc/t44/s507",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s507/"
+    },
+    {
+      "sourceTreeSha256": "902aa8bc9a261efd0317f2fcc49685783566c5f2443c22f6e79cb48f9f7aff00",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s508|ebb64c2097790b397a3c4fe7d1fb6d41d9a97c20f2be143fde9210c8644e8568",
+      "sourceIdentifier": "/us/usc/t44/s508",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s508/"
+    },
+    {
+      "sourceTreeSha256": "df4ba11a5738610b36e27e08bae5a57fc559f6e1c6fe05d99dddacbde8ecb889",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s509|df910b503e6db1a58385a7e5910d104d0f59c096ecd8791aa82810ee7e0fb91d",
+      "sourceIdentifier": "/us/usc/t44/s509",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s509/"
+    },
+    {
+      "sourceTreeSha256": "5e9878f6af01befad25b131ddeacabc3cfab9a93ef75811dfa1063baf7539de3",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s510|4acde58709016226e5d8fe809228e544418e76d9824c7be52d14e1fdfbe4c148",
+      "sourceIdentifier": "/us/usc/t44/s510",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s510/"
+    },
+    {
+      "sourceTreeSha256": "57c76a9d891bc20a94d046bd8abd975777a616a0a4522def00ce16420d7dde91",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s511|37bf0236964c916a04884f7398fcb993484334b5ed426eeeda888621dfa3533d",
+      "sourceIdentifier": "/us/usc/t44/s511",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s511/"
+    },
+    {
+      "sourceTreeSha256": "4cfd4ab78bee20133008598ccb6c9b8bcf2718a64aa18a8bfdd70aed3d7f971f",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s512|ce860b425702d848c53f74d19c428e3d17305ffbfb23f4902d7aeb218c27dcda",
+      "sourceIdentifier": "/us/usc/t44/s512",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s512/"
+    },
+    {
+      "sourceTreeSha256": "fede285a05a652f7c63cbc18ba15f65e5e35b8994bb7f6342d1d5d846ec54288",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s513|e2e05355aabbd63a19c3b6e1177bc244ef87b233e64aa2c7ea3a2d09f7536244",
+      "sourceIdentifier": "/us/usc/t44/s513",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s513/"
+    },
+    {
+      "sourceTreeSha256": "2887eef2d4095ccaf701e8889b173fe434cd7cff7fcff1e561574927faafbee3",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s514|260d82714bc13ef0a446ec94351cc7bce08e535f33de6e363c2643e8dee01f14",
+      "sourceIdentifier": "/us/usc/t44/s514",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s514/"
+    },
+    {
+      "sourceTreeSha256": "a58eba20953bb62eba9e0e8f3e3ac1f7d888200a2951332b1bec001339b7749e",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s515|605f6b947a8fff77675f3c2b538dc7d0d2f09bde421e28f2c6465cbd87d9ffd3",
+      "sourceIdentifier": "/us/usc/t44/s515",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s515/"
+    },
+    {
+      "sourceTreeSha256": "18ccde95fe257711683f6dd505ad21aa9d0318dd3b06008a5d64554eb743a79f",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s516|39adce249ce5110b40ba4230a7056cd6c0d261796612b6176437f0e7d1afe5db",
+      "sourceIdentifier": "/us/usc/t44/s516",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s516/"
+    },
+    {
+      "sourceTreeSha256": "4ad4f7e8f2977e219ccb6206f4f867fb624138c9c2dbe83beee554ba6562d3ae",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s517|14ee1a4cc74cfe8f1c0608f1e92a5da875816700266e25e8890b642da61a6d15",
+      "sourceIdentifier": "/us/usc/t44/s517",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s517/"
+    },
+    {
+      "sourceTreeSha256": "1f88531ca2007be0a1ec2c32419f8ba56b1e01ec08da266ac910be9b7997a8e4",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s701|819d7ae2f4714a49517463a173e81342067afe5ebd8206db164f56dfd2225615",
+      "sourceIdentifier": "/us/usc/t44/s701",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s701/"
+    },
+    {
+      "sourceTreeSha256": "e87a0ca0eea9fed5d3f9ec98403b93f6df2884f880be12cf94cde46c356db8d2",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s702|5ebeec40162b5aab1056750a084e5c1707bd9d49c4b5e4ae12a20a5df327052f",
+      "sourceIdentifier": "/us/usc/t44/s702",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s702/"
+    },
+    {
+      "sourceTreeSha256": "1f133037678d8e077e1718de5e5f4950cf13f78975d79583f556015d7eac9abb",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s703|893dc293fca72dd72972874082e2a8d8d4740da688bf8fe6605a595299a834e8",
+      "sourceIdentifier": "/us/usc/t44/s703",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s703/"
+    },
+    {
+      "sourceTreeSha256": "22bea5c87730c2253aeebd14265243e81e4443592458505f245a49311779dad8",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s704|7c413946ee7e55fa9666b2c5802ee7739ca6648cd41b0311166efe57e93223e5",
+      "sourceIdentifier": "/us/usc/t44/s704",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s704/"
+    },
+    {
+      "sourceTreeSha256": "f9d9606cea5e6bd7b764704a9d1fea275b57f5e7ccedb125d508d702f2648542",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s705|8abdca867df0e89776d8443438a2c78e1ba918553adce89b3cf90d1e13b0c9e1",
+      "sourceIdentifier": "/us/usc/t44/s705",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s705/"
+    },
+    {
+      "sourceTreeSha256": "be52b77d16edb83137dee064644ba7d277ccecfa1b6ce26a873273b774dcc794",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s706|5a23c1c01803ff0d3b9caa58cf423f6716ed018b5bccc041473350a898fb32f1",
+      "sourceIdentifier": "/us/usc/t44/s706",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s706/"
+    },
+    {
+      "sourceTreeSha256": "bc3a9bce48cf8efd1a00bc51156e807b7a78f207fb5144482bd3d6811dc616bd",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s707|d6d6766e467cc35acc027904a18d0761654c9b736de86ce5bba46eead220ba2f",
+      "sourceIdentifier": "/us/usc/t44/s707",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s707/"
+    },
+    {
+      "sourceTreeSha256": "376893a5efe5d8616fc1e381e80760b73a79a01a2629c81ec833d8245ba48bc3",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s708|9a6b9540f417853b8d6320b5adb88a7c7795988f73fc016c9535713bce852f26",
+      "sourceIdentifier": "/us/usc/t44/s708",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s708/"
+    },
+    {
+      "sourceTreeSha256": "e1a45c5abd9f5d597f58441bfa5de623b8b78bf079beeaa73efaaeb4bd22611b",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s709|26e2727da65682d042e6af36cc9027eba45933359f03f81a043c53704ab983b3",
+      "sourceIdentifier": "/us/usc/t44/s709",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s709/"
+    },
+    {
+      "sourceTreeSha256": "5d922a92247dbb5f86eca62f50cb46842fb32b6d0e2fb390f2f4fd7a318084b4",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s710|25b11e8470fefbf2b31bc249cac3ffdf5a3c3d4e315914682ad4adae94dc9955",
+      "sourceIdentifier": "/us/usc/t44/s710",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s710/"
+    },
+    {
+      "sourceTreeSha256": "4288ddd669ffe32cb93f87ce62217028b4c20b8a0890f27a3e126cc3f87cfc87",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s711|4895933193e848d786984d93ef3e0c00f18565a7db5d2f50e9a2c7e901e193e8",
+      "sourceIdentifier": "/us/usc/t44/s711",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s711/"
+    },
+    {
+      "sourceTreeSha256": "faa97180533e712a4c4a6ebe5ffdb956df0a0271598da14771493942df7714c1",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s712|a4d4e3a3ef349b6f72a847b87a353d5d3f2edadcec2c730f023c541508afcf80",
+      "sourceIdentifier": "/us/usc/t44/s712",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s712/"
+    },
+    {
+      "sourceTreeSha256": "80be3b89629e0f76dad527b58b786467e4a214ab9e91e5a2e1dbc4c68152cfb3",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s713|6862e902ab66e53212b34e063064381fccbc4bd30f59ee0d977abe978aa9afae",
+      "sourceIdentifier": "/us/usc/t44/s713",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s713/"
+    },
+    {
+      "sourceTreeSha256": "211bad31f9d4c33115eb48c6a9526beb5af7def70140f3bc8e47b5c96998f1fd",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s714|f008dcf3f255a61d49d06a9edacb620720679363f8a2ded8abf5e191e52ca298",
+      "sourceIdentifier": "/us/usc/t44/s714",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s714/"
+    },
+    {
+      "sourceTreeSha256": "db7b381d609945c50f4490c45ab96172dc2a7663af5697d16e4e12185944bc37",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s715|f676961416b1937ee2b671c437f5823cdd8d09b055ac600833286f60f7e87898",
+      "sourceIdentifier": "/us/usc/t44/s715",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s715/"
+    },
+    {
+      "sourceTreeSha256": "8be9b1e34f1a643c90488a166db2ee222315cce7c7f5d114f23131de1c5855cb",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s716|0f7b642050c8c9c2ebb27a16b5b0cef8271f5a15abe734fe54e53e546d6eb90f",
+      "sourceIdentifier": "/us/usc/t44/s716",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s716/"
+    },
+    {
+      "sourceTreeSha256": "229462e7f174033cb44717120c663eaa63a2b744acccd771f038130f36bc8f59",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s717|88a0619f23be51e9e06d33901ef22bcfd72beb0936c5a7f1adc4d9fa928c484d",
+      "sourceIdentifier": "/us/usc/t44/s717",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s717/"
+    },
+    {
+      "sourceTreeSha256": "a776965abfe106d1c610b6fc1a3d2fd6a4edd5a36aa9973648880e00927703b6",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s718|406240edaf0dc02273c71e91b7a1708f01b050c0c285c9ced4e08a34546458fd",
+      "sourceIdentifier": "/us/usc/t44/s718",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s718/"
+    },
+    {
+      "sourceTreeSha256": "d228fc5bd2aeb72c6b3c7805c93a22dfe9e820afb2546e8b4369e6bfc0f86179",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s719|0663b5b83d3d2af6f9a1d0bc45d56d260b85e1fcb9594d088605446145c0d38d",
+      "sourceIdentifier": "/us/usc/t44/s719",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s719/"
+    },
+    {
+      "sourceTreeSha256": "9c7d6d377b84e27ab69aed03e123fb528345a8607a4ae86ba6d84737139013a1",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s720|4effd83a792c2507017b2a8f860a26cdac7cd434c46b7eb4c10ced2cfe13e824",
+      "sourceIdentifier": "/us/usc/t44/s720",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s720/"
+    },
+    {
+      "sourceTreeSha256": "525593590aa1d148086923cf6dfb02135afbc512bf75261ad2853517c4ace3d9",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s721|4644b093868c3085c37f9b65f5d18ec10e07b716582935ac5a1246bf6e5c5697",
+      "sourceIdentifier": "/us/usc/t44/s721",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s721/"
+    },
+    {
+      "sourceTreeSha256": "15e43075c929f82355aaec59ab3f3561a87fb12ecf0b248e87f1148d12aad7f2",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s722|d2265932983c3b70c5cae2aa630c14b7709e7e04593f2979255bccfff72bbb40",
+      "sourceIdentifier": "/us/usc/t44/s722",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s722/"
+    },
+    {
+      "sourceTreeSha256": "e89c9eb74480a11a3c73ad53f038475344927bbfdf0cd2243e51008d66638fa1",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s723|35b514e3752762f7cfd6fe3468274013ded920e388326991cfcbfee6287b05a0",
+      "sourceIdentifier": "/us/usc/t44/s723",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s723/"
+    },
+    {
+      "sourceTreeSha256": "7e17b11b5d0f472e56a954fdcd447f2d50bd718366ad3a1a6969b88d569f2bf0",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s724|42a1336dee0e7542800469c578583de378ffffade6c503cb4bbd28126c904ba3",
+      "sourceIdentifier": "/us/usc/t44/s724",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s724/"
+    },
+    {
+      "sourceTreeSha256": "25d7238dfe9c6fab03c95bc8fed8bf9a3a3e262243ef3bcd8317509b1bbacfad",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s725|4a8b9e7ab6f75702e6f9079e28e4876d8acb0d5d631ddff20390770b93e0d2bd",
+      "sourceIdentifier": "/us/usc/t44/s725",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s725/"
+    },
+    {
+      "sourceTreeSha256": "a101c38a988f8fb5f61e134d8587c399defe4a813a4f80dbc493d51194a0bd75",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s726|c592183fd7a5aaedb47951505ad20c47b7fcacd34825369f104506ee5a78416a",
+      "sourceIdentifier": "/us/usc/t44/s726",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s726/"
+    },
+    {
+      "sourceTreeSha256": "4b1a1ebee803a217168182527ec7bbf7359284fe12e740bda7b6411387932943",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s727|8f37d8250cbfd18ab8bee6b1da6e2f4d33cc6089f8b46c69d1b4fe74ef3adc40",
+      "sourceIdentifier": "/us/usc/t44/s727",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s727/"
+    },
+    {
+      "sourceTreeSha256": "99ca565d5bb8f5c0adf9769ec1ba93ca0752cbdef118f3887782b44d04762f1d",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s728|5f807af2459592e35c13704bb1ff05e22f7fc21e90e6d911967d84d7200cb7bf",
+      "sourceIdentifier": "/us/usc/t44/s728",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s728/"
+    },
+    {
+      "sourceTreeSha256": "9e38a297c67c45c6cb8459eeede2faa7b7a9c1d7c640fe9f0ae768194a91c5f8",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s729|d0467799cefca4e12f7a97c2b88cfbb8cce68337c8a50e46bac2464b6f1c2629",
+      "sourceIdentifier": "/us/usc/t44/s729",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s729/"
+    },
+    {
+      "sourceTreeSha256": "b755d0e91a6e4292a07d22a2cec288c4f7fc0fb30437582a4c62e5bdffe06bf5",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s730|d48886dce5343533987b2f4f83f842c15eac828c94e1ff242c88813c0c0f6e03",
+      "sourceIdentifier": "/us/usc/t44/s730",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s730/"
+    },
+    {
+      "sourceTreeSha256": "f2f18ff758fcc28478a765c0d5c6108e3cc2def42446ed61897ef26ef2799c25",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s731|9dcbbaf10a53785f1dc0b26fd3254d984544fb6b69da0144f5ef919018b7adfc",
+      "sourceIdentifier": "/us/usc/t44/s731",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s731/"
+    },
+    {
+      "sourceTreeSha256": "47f16b95464bb98c1e7da357e5df6c08e4fb33783e6741a16a599fd40de278e7",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s732|d5b5938509572e30a092f08c3134ac7744d8093d188ee17789741caf6ce4a7d6",
+      "sourceIdentifier": "/us/usc/t44/s732",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s732/"
+    },
+    {
+      "sourceTreeSha256": "d0867c7f984c4d05edfb01d970ad83defeb983bd37717a2404953006d0c912a9",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s733|cb1bb4295dd667a39c7ab182596068ce234f3ddce5f9ef3fb2ff0f6c9ccaea0e",
+      "sourceIdentifier": "/us/usc/t44/s733",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s733/"
+    },
+    {
+      "sourceTreeSha256": "64717f79afd484fdf7d010e4241bbfa31ce5365cb0ad77d19f8e1a6e7986a4f4",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s734|8c34de284171bfb4ffc9169d2716ad0f1aac96b761cedd5711caca96138cfd88",
+      "sourceIdentifier": "/us/usc/t44/s734",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s734/"
+    },
+    {
+      "sourceTreeSha256": "36e550ba9f46ee11050b2fd4f21a42288cc973ec1d177fa27621dd0e3fa26eda",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s735|37d0cea2eaa09794f5b404975649a1838d216b771ae9fe6ba29bf6a51cc83c3c",
+      "sourceIdentifier": "/us/usc/t44/s735",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s735/"
+    },
+    {
+      "sourceTreeSha256": "85ee2009a8ff544c7d1ea49b4636ed27468233d4ae1877193023e1c217ab3294",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s736|a651c805d53d0a7a9bf0e7640b22ddcd27971a8671b83dd531774d3ecd1d53ee",
+      "sourceIdentifier": "/us/usc/t44/s736",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s736/"
+    },
+    {
+      "sourceTreeSha256": "177fd0be45e19560fdfcb42867575b8c5651dc7fd990c73339f543d45cc27023",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s737|5ec705d37f8eefc55df378dc7c7ff88adbced2ffe560d2252e994a8bbe16b096",
+      "sourceIdentifier": "/us/usc/t44/s737",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s737/"
+    },
+    {
+      "sourceTreeSha256": "7e793a1face7f437009adc86025a39d83feabf4e16702cea4fe33838350bc2ec",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s738|ab5556b2702e1afbc63b01149e9160678b56907d687a51babd821ca7f2cc7696",
+      "sourceIdentifier": "/us/usc/t44/s738",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s738/"
+    },
+    {
+      "sourceTreeSha256": "b6a75abf9b0c8bbf622f562fdeaf15542cf8ab0320d67ddd74d34146bb297099",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s739|875c09a098b8d2679de1e5b08f4530847279a99286b943f0b55523769ec4aa13",
+      "sourceIdentifier": "/us/usc/t44/s739",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s739/"
+    },
+    {
+      "sourceTreeSha256": "11034924e2499452dea7a3125c6c5c4bf7d10ab7ce52d152b0f5387d51868c85",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s740|3d3ff9d99000e531eda8b2f809e49b33e128778ac49c6784ba24bd9ab6fd5f7f",
+      "sourceIdentifier": "/us/usc/t44/s740",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s740/"
+    },
+    {
+      "sourceTreeSha256": "4a7e0d4d45c91f17c10f2ee62e968347cbb0d267d6e3c5433a8539bbc294f7ba",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s741|ce28fb22ad71de457e5afe6a366b75a67e571b1621505f101eee05abc5085b7f",
+      "sourceIdentifier": "/us/usc/t44/s741",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s741/"
+    },
+    {
+      "sourceTreeSha256": "aeac1fecd1c78d01ca7abb341f8287166651508791db99349d0e732e38cceb47",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s901|8feec1a3e2028d4006d583a75c623cff643ba13c5f059da4d8e0bf274c06f2ca",
+      "sourceIdentifier": "/us/usc/t44/s901",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s901/"
+    },
+    {
+      "sourceTreeSha256": "411636678256d8842b681d8c1b82055cfd6239e5db268376e0047ec92b8fdc40",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s902|57034ab3f3d98dc565b7332d2f75bcf8f9cbd051422f4f6c78d8aa62820b850f",
+      "sourceIdentifier": "/us/usc/t44/s902",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s902/"
+    },
+    {
+      "sourceTreeSha256": "dd3fd020130520f5933e7b2751be3c51d844cb2c259dd8f94fb785714eeb47a9",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s903|50daede72da4a589530ab41553a1fcab2706478e86b99d1a2da9899014ee2166",
+      "sourceIdentifier": "/us/usc/t44/s903",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s903/"
+    },
+    {
+      "sourceTreeSha256": "795b06776232f73bd0a51820bb671d10778d1c366bd88eb3ab8ec2624941c7da",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s904|c5b7354f839dc12f923efbb27db90064e4705e17c0284597b8a4b1abc822755e",
+      "sourceIdentifier": "/us/usc/t44/s904",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s904/"
+    },
+    {
+      "sourceTreeSha256": "0c5b444d81706747e8a788024fa4c91284bb64b0c955f69521583fcb9c6a7df9",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s905|e32e58a00dd3ea8c9faff539aa4c453a038a4a5ef1b68aa7ffe4a4468d3912b9",
+      "sourceIdentifier": "/us/usc/t44/s905",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s905/"
+    },
+    {
+      "sourceTreeSha256": "d0b192eeff8bd8f49fe378cda119f2a32d95936cc18c4df2ae723d5fa2231666",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s906|108de0afc0dac6b2debd8ef2eb520d279261ac1e0deaa6dcee3c11577326430e",
+      "sourceIdentifier": "/us/usc/t44/s906",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s906/"
+    },
+    {
+      "sourceTreeSha256": "1d509df7a2aa66f06b8a9e06f68195f3fe662824cf29279ed6b70ece564c407a",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s907|60b9c070a69f196e47703c5224476b57596268acbe83b545df619da5598ed84d",
+      "sourceIdentifier": "/us/usc/t44/s907",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s907/"
+    },
+    {
+      "sourceTreeSha256": "094609376280827c56a2961e5926e6b404ce378096b770b03041b73daca61f59",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s908|4a69d30165a606fcf801e618cbe5df437d441bcfe5ac8dc40589660ee0862eff",
+      "sourceIdentifier": "/us/usc/t44/s908",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s908/"
+    },
+    {
+      "sourceTreeSha256": "e17c699f6eaeb4cab4bca23cc0a6102bd448ba4a5cc2dc1cfbd586f740212a48",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s909|8ee86f1a4b57eaa73640e08fef61a818aad7007ea44bccee8fb83683bb42f39d",
+      "sourceIdentifier": "/us/usc/t44/s909",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s909/"
+    },
+    {
+      "sourceTreeSha256": "daf970b5526588b96f7d84ec151f98bc636a3090d71a5e717f0a0977c127e6a0",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s910|e045ae79df0c56f64b2554b83dacbcfbe2dc8d1953fe840980b3c271db51cb20",
+      "sourceIdentifier": "/us/usc/t44/s910",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s910/"
+    },
+    {
+      "sourceTreeSha256": "b0470bd6c81f24f9c4cf3cde69226e941a759d3c59b3ff9bcfd206619c8a1a53",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1101|3045aabdacf79bbd1e44ceef46af738d4e07c63200715aaee1c3e3544505140d",
+      "sourceIdentifier": "/us/usc/t44/s1101",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1101/"
+    },
+    {
+      "sourceTreeSha256": "7cdb0819ea09dc0206cb67fa06afb1a1d8aa12a95ca0d61cae9c8957ac8e5d6e",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1102|b3ee4a46cdb2070ff6e76cfbcd1cc8c760125870a60c5b9db1e4c8ad106290a9",
+      "sourceIdentifier": "/us/usc/t44/s1102",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1102/"
+    },
+    {
+      "sourceTreeSha256": "9a44047ae449bdd61a2936bdf96e573849147086a61f16803aea0bca09a88ccc",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1103|2eb587979ca9e4850792d4f912c4454c108f924141ec9a0b4227cf21384fc400",
+      "sourceIdentifier": "/us/usc/t44/s1103",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1103/"
+    },
+    {
+      "sourceTreeSha256": "79c37dc642706f674a23261f968636bc7366a51dcd4a45a1229587b64cdb06c1",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1104|2a13444bbf939c9b4c12beebfa56f9dd2c56c5bc61908de0bd36b112ce9adaf2",
+      "sourceIdentifier": "/us/usc/t44/s1104",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1104/"
+    },
+    {
+      "sourceTreeSha256": "fcbebf4e8f382b3ebff3b8022389a5373a0c1846c7a493bc4ec4fac5e513e602",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1105|136facadef9b1e911d54124953825e74fb5591c509091c7d8e098f85238b6c14",
+      "sourceIdentifier": "/us/usc/t44/s1105",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1105/"
+    },
+    {
+      "sourceTreeSha256": "963a6f190c7f653cdc416fdf722ccc47e72d7cdc99ddb1dc1a1d283eb6987502",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1106|91ab2f9198668c5910176ae82d3ac924f23805caaff5125152b095c8d5c5b178",
+      "sourceIdentifier": "/us/usc/t44/s1106",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1106/"
+    },
+    {
+      "sourceTreeSha256": "d4512538247061c992d7c0b890424cf12d0a426df97bb30cbe0e6e3de452cfec",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1107|cdfcacb4f77d2d95a925a3c86cbb537d83a7537fbde096977a7e2048ed02fbf8",
+      "sourceIdentifier": "/us/usc/t44/s1107",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1107/"
+    },
+    {
+      "sourceTreeSha256": "b8094b6e3afd91be48a7a6f892468c65c824085078fd129cc1bcc6444be04696",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1108|f570be3149bea9f87ab41f06ce66a7e5f9815b91b26f45b3b6012985c1c2c271",
+      "sourceIdentifier": "/us/usc/t44/s1108",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1108/"
+    },
+    {
+      "sourceTreeSha256": "e92887890199a3b9ec0c9a20e143a72f33a562d10ba85ebf0a8d2efdff1de835",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1109|d5ffa93df8db9b83c5575e766a612ae685a5d3920eb721a5952b1979c865d4f6",
+      "sourceIdentifier": "/us/usc/t44/s1109",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1109/"
+    },
+    {
+      "sourceTreeSha256": "870ca5330696bb27517f65ad8645f79e2bc7f4cbf02ab9a585647f5fe34636bf",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1110|93680ae2c76283b2ca8b742fb9a94849be7839406a04d3c1f95d0c2985dcd2a2",
+      "sourceIdentifier": "/us/usc/t44/s1110",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1110/"
+    },
+    {
+      "sourceTreeSha256": "fc86d6aef054214a8771e7c38dedf968cf2f09bee25f2951133f50342dbfc4c9",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1111|240cce0854c0d32ecfec4dfa278c48448527dc7c51cdc4b520200a5c977a43e9",
+      "sourceIdentifier": "/us/usc/t44/s1111",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1111/"
+    },
+    {
+      "sourceTreeSha256": "1b448d4f444dfa00c6bcad00a1b10dc68f75e095381664e0ab08fef91b796b66",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1112|f8bccaff007a91102a779aa633b31a7df50dcf5d39d3779a701e211cdd08d470",
+      "sourceIdentifier": "/us/usc/t44/s1112",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1112/"
+    },
+    {
+      "sourceTreeSha256": "8a33b3fcffa6fde3949b23d15b44b18d031610a76525091c4ca40b96b5000f17",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1113|49043e4316e092c0e86637d22874e6ba6844346d884a323850643b9b5a4becc2",
+      "sourceIdentifier": "/us/usc/t44/s1113",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1113/"
+    },
+    {
+      "sourceTreeSha256": "2dbd110b9b3d5aadef935693ba660615ce24d97635c820d6781debb08544fc43",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1114|a925ef85fc4068d718b8de9a7b71cc21146d519a459347a07fddb2ee5f5095c0",
+      "sourceIdentifier": "/us/usc/t44/s1114",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1114/"
+    },
+    {
+      "sourceTreeSha256": "89e164c33a0ce9bb6a89a45adc4608e1a8862238ef125060df28758f34345a8d",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1115|f4b1ec093e555bb47803246cf760ecf9470a73afc6f84dd5b851217cbae08f06",
+      "sourceIdentifier": "/us/usc/t44/s1115",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1115/"
+    },
+    {
+      "sourceTreeSha256": "de78f874f049e9e304a547f5bb901db94652f6c3ebacdfc933346ea11611a3f1",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1116|c8bc5eff2ef095b548e8636a14d756dd4f2eafc8ba4102d8a5905924886dbb76",
+      "sourceIdentifier": "/us/usc/t44/s1116",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1116/"
+    },
+    {
+      "sourceTreeSha256": "d1dab6d64047faa90d36134fe9c7459ce1d5567102a85b3640a9fd89559c6649",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1117|4cc7d8fa74e282eef912e627a5026808dcd8bbbd244b98f1b07340c435826f3e",
+      "sourceIdentifier": "/us/usc/t44/s1117",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1117/"
+    },
+    {
+      "sourceTreeSha256": "0c8089e2ddb50ac3d47bf84e6bf83d1c7872ec670314ed1675e16b1a86c0382b",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1118|cea8df2760d32b3102bed0f299e8d82c0e79a4cede6cc915f8c569bb76d6ee9c",
+      "sourceIdentifier": "/us/usc/t44/s1118",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1118/"
+    },
+    {
+      "sourceTreeSha256": "67577ffd11592b870a1c6be9e8ed0e416a4913d8306f06fa2bfb7e1a38d9d81a",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1119|5d705e49db4b4174290d522e4ee03cb9f144289ff12d65f653c3f73ad34843fe",
+      "sourceIdentifier": "/us/usc/t44/s1119",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1119/"
+    },
+    {
+      "sourceTreeSha256": "a3a588be0d43cbe2e07755d919d5a7240b69b7968222e9ca2cb83bf60d94d2ca",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1120|900566b83433b708a7e829263b630f3cd4f030971ed4c6196a421d532f6e0f69",
+      "sourceIdentifier": "/us/usc/t44/s1120",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1120/"
+    },
+    {
+      "sourceTreeSha256": "91fe61c0b121b8fd7d9daed8451831bd5e4ec447abb135829b2bfad0043f63c0",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1121|09311d436ede2692ed93f5499ad4310c65a7705db7973e59344c2584d0890748",
+      "sourceIdentifier": "/us/usc/t44/s1121",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1121/"
+    },
+    {
+      "sourceTreeSha256": "5a760ffd84cdf08266d854a2aef2160f9a583c23cbc36fb3f281a5110e7f47ed",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1122|b79f7b7e12979bed104903bed7d8ceee7cf4aa3dfe1e134db1a3ad2f62ee98f8",
+      "sourceIdentifier": "/us/usc/t44/s1122",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1122/"
+    },
+    {
+      "sourceTreeSha256": "d2c4277cde57175f91246a1b78cb909ef62b1d440fe56390ce3f673b60099ca4",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1123|c9655714a622696fff7494ed8cd040e140e12153ccf66802c81027fe4ddd8b2b",
+      "sourceIdentifier": "/us/usc/t44/s1123",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1123/"
+    },
+    {
+      "sourceTreeSha256": "612faba44f7964ea83976e45b411a92eced59244b0ee007be2f0a5c84d94b36a",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1301|cc910cc8337471066992928136facb51d15cf94fce395cab099ca164d9b07330",
+      "sourceIdentifier": "/us/usc/t44/s1301",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1301/"
+    },
+    {
+      "sourceTreeSha256": "0ad1d17ff8e4dc5adc933ca37b1e31e11926ec2c5362d2c173fadf17f751007a",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1302|33f68d7f5291b046a5477041189954540d3b4c03a472ab70ca89f15134350e01",
+      "sourceIdentifier": "/us/usc/t44/s1302",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1302/"
+    },
+    {
+      "sourceTreeSha256": "afd6715cf9427a47c569b138de0422eb37954bf7094069e5de64af7e710c60e3",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1303|68ac06c79d351ea67c5a91899fe02fff22a34fd963356e46980df9ea693c3650",
+      "sourceIdentifier": "/us/usc/t44/s1303",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1303/"
+    },
+    {
+      "sourceTreeSha256": "cc0a2aaac8110cbff4b4c0b0d2af3a61fca10c44cdedf1af6414719fd9d60046",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1304|a2867193134cb36a3a5e9e9f0d0738209a7b11a6fafab808db874a51e01bcbf8",
+      "sourceIdentifier": "/us/usc/t44/s1304",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1304/"
+    },
+    {
+      "sourceTreeSha256": "538770e09809fbf5e9007c82aa913b0478efd985b447bffe92b5d1bdca1599ab",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1305|1be76e2020d99b37ab119d330b87b1711ea92a317a40c020e7af22d9c075ae4e",
+      "sourceIdentifier": "/us/usc/t44/s1305",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1305/"
+    },
+    {
+      "sourceTreeSha256": "76faf37a1648b1dff35777a8d3a62bf401f41d02616c1bc5d886f27a01830bbd",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1306|e45185b5a38d3b3cecbfb7356746d1ec8a10696a7321f3045b6ecd5e97506d8d",
+      "sourceIdentifier": "/us/usc/t44/s1306",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1306/"
+    },
+    {
+      "sourceTreeSha256": "f50cac9cd312cba21a29b94f9c5d308f255833e43e45b437811fdf4203ca4888",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1307|bd50f249a6e99519f4049193cb474efabf50c20d5d926b82cc03aacbc9fa6d1f",
+      "sourceIdentifier": "/us/usc/t44/s1307",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1307/"
+    },
+    {
+      "sourceTreeSha256": "a74c080d01fcfda95c283a3f2a645423a03ee6e8df131acf4645c9a224a0c02e",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1308|f90debb4df794e7d60c82c3f848aa9a7ca26dc8f1f3cf21033e28860ce65a05e",
+      "sourceIdentifier": "/us/usc/t44/s1308",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1308/"
+    },
+    {
+      "sourceTreeSha256": "2c1a27a10cd690b6b7ec5f59945e063f82d575a59350f7cbd5f08b5dfd8fe238",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1309|bbdbaa3021714f7547028c486b61db48a0cba2690ca0622d1d5a5d1cf878acef",
+      "sourceIdentifier": "/us/usc/t44/s1309",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1309/"
+    },
+    {
+      "sourceTreeSha256": "22dc2cdd680073193fceaacef3d4d8c9f6790547f605f2fe3151d59ef80320da",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1310|0c4f6cc70df456a8cbe389a40ee8d637b9aa5353e3b3d8068d6313dc970079d3",
+      "sourceIdentifier": "/us/usc/t44/s1310",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1310/"
+    },
+    {
+      "sourceTreeSha256": "bd8af4d6fd238036ea286a169484556aea1945d45dd6d460c0de971556c020ee",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1312|8fef59ba6ebc29c488bebfb9c6eb133fd18973d0750bd083e7e16018d47f3a0e",
+      "sourceIdentifier": "/us/usc/t44/s1312",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1312/"
+    },
+    {
+      "sourceTreeSha256": "4ce1be3d40418b3c3d5cccff0d50ee5d5e673fcf7ac7d91e5c37463b9accfe69",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1313|5a2c6c1507c27102a04cd096e77810258b1f2f60ff0b7bb3cab580caa37af760",
+      "sourceIdentifier": "/us/usc/t44/s1313",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1313/"
+    },
+    {
+      "sourceTreeSha256": "26cffba83f9764047b5c5f2bb818f903b6086cd0906e88aa6252400953158c43",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1314|979a877760b3a7d5877ffd1a611fd6c59395b78247c35a2f6089575be33cbd62",
+      "sourceIdentifier": "/us/usc/t44/s1314",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1314/"
+    },
+    {
+      "sourceTreeSha256": "8c697de219ee115a3d0c1b8f8385201a3c2bf24e1348cec57808c43ad95d080a",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1315|e208db1b23e91d6536d2d83fccfcd6335f0457a13aca0da2b7c5753349872373",
+      "sourceIdentifier": "/us/usc/t44/s1315",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1315/"
+    },
+    {
+      "sourceTreeSha256": "020132002b82f88df9a13ab8dc7cd228fcf284936f40fb0487569c70ba150c46",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1316|309aa381ab2a13774861e288d5d186a53631649bb7a4e753a04748415b387ae0",
+      "sourceIdentifier": "/us/usc/t44/s1316",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1316/"
+    },
+    {
+      "sourceTreeSha256": "21eacf4013591d0f8ee4889172f91729cd725bd966454de75c267b7343a67759",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1317|9b4f08eb6899d2570553a72aa4f60da54b5dee13809e181513f3d4ecf4973ce3",
+      "sourceIdentifier": "/us/usc/t44/s1317",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1317/"
+    },
+    {
+      "sourceTreeSha256": "2dfa72cd4a70d1f6c4b15fe304c15c1285a180004e72f87404922679f8064cfa",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1318|e4fd5192da3d2603b9653679e345b938078c7b82d57ef42fd9fc6b12c8d2f080",
+      "sourceIdentifier": "/us/usc/t44/s1318",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1318/"
+    },
+    {
+      "sourceTreeSha256": "55a48a1a001acfa541c30d8e09544da13a2cc5f72e340f663084712791b72496",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1319|2dc6bf02ad272180d14f5db4bca5c5d31bddc927ff8020dac3ec68fb7bb89cc1",
+      "sourceIdentifier": "/us/usc/t44/s1319",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1319/"
+    },
+    {
+      "sourceTreeSha256": "5c641c1c9828a515522d8bb2537ec95996d587bfd51c0f4b0743cbe68a25d82a",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1320|d831880e087544ea984717f10a29f9aba9c41f0e13692a6e73a4a59d85ba89a7",
+      "sourceIdentifier": "/us/usc/t44/s1320",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1320/"
+    },
+    {
+      "sourceTreeSha256": "19994a9ec35942086446ec069ebac91b0f1afbb52e3005fc977a20aa3b5e5ee5",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1320A|42a519a2f1be291e155edf34615b2aa789ebb1a70b77bf16be19a2c7c98e8978",
+      "sourceIdentifier": "/us/usc/t44/s1320A",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1320A/"
+    },
+    {
+      "sourceTreeSha256": "59aa337081f70573c8e0d574d77de35d00b27859a2c04ab074343e9c43e6d4ad",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1321|80d6e316fe9bac449d92b392596dc8e33613a8ba2cbde09814e99cb237be050a",
+      "sourceIdentifier": "/us/usc/t44/s1321",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1321/"
+    },
+    {
+      "sourceTreeSha256": "3701355fafbfa5ebfb7d41adf0fa747e6e359b66ea1374ab08c25fd2290a372c",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1322|ea5256ff8345c44fa95a316275ce8ef42322d3616c5e4c4e4fd317db6682e572",
+      "sourceIdentifier": "/us/usc/t44/s1322",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1322/"
+    },
+    {
+      "sourceTreeSha256": "6921cfea88069c4063fe0d8aa326ceba79124599d36fbe278d6cefa26bc17d5f",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1323|2fd66d623923035b67d63529163e6b190e106173badea33b7453b0fa59ff95e2",
+      "sourceIdentifier": "/us/usc/t44/s1323",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1323/"
+    },
+    {
+      "sourceTreeSha256": "111376c77b21af4a0b8dd94aac64e1ddcb7ba8887acbaf555bd4f9bfbde2a8f8",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1324|018445ee823c2dcc003649525404c71d96fc9285e870128258844cf09d2d8e2b",
+      "sourceIdentifier": "/us/usc/t44/s1324",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1324/"
+    },
+    {
+      "sourceTreeSha256": "2ef4644bdb3f1f8e27915a3333e907155c1d646c139d738b601769fa13be4f51",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1325|19034cc2e505fc1088b327ea27f4d606292fbf1087b36203e8dfdee2802fc2ef",
+      "sourceIdentifier": "/us/usc/t44/s1325",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1325/"
+    },
+    {
+      "sourceTreeSha256": "8a508d6c3d94e11168c915c0b5cb3ca6a9ac1a7fd863f580fa0110259ba044ce",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1326|0486db9b7f654c33cdcf0f0bf33ad3d5d8337fb698ddd334e3e27cda99d0ba42",
+      "sourceIdentifier": "/us/usc/t44/s1326",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1326/"
+    },
+    {
+      "sourceTreeSha256": "bf68a5d996007f66b11b3ab3f0b6ef4bd179bebc24fed9243a753e08397b38ba",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1327|13221e3d30cd91248def7165828de8f93e4febcca2a698dc5dc25461ceefee67",
+      "sourceIdentifier": "/us/usc/t44/s1327",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1327/"
+    },
+    {
+      "sourceTreeSha256": "888413642d59dc62ce83191897487731d491a7480726ba628aee1e9f621eb711",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1328|27c66101576208d8ededfdb93062c78ba396066376b917797493a0c8deb8075b",
+      "sourceIdentifier": "/us/usc/t44/s1328",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1328/"
+    },
+    {
+      "sourceTreeSha256": "054ac9d1b0fc5e87b9775b481f71d28bd885ddeec69f141ff0c35b5c796b8c33",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1329|359cc19ae69d0678b75bfa82a8022040f079bee9c929524cfeac6cf33ca9f00c",
+      "sourceIdentifier": "/us/usc/t44/s1329",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1329/"
+    },
+    {
+      "sourceTreeSha256": "a46f435ad84cd383f62eb69c8d935584e49dc821e362afc17af46febe00daa35",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1330|3dd67d4ce71819704335d65b55b08d3d80a245ec10e2afdcb6f70e16efdc9968",
+      "sourceIdentifier": "/us/usc/t44/s1330",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1330/"
+    },
+    {
+      "sourceTreeSha256": "a12478be146184fc587f5ecbe76d7b324e569c91ec998944fb1370e2e6ee4c85",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1331|5f5ac186b5b6b5ec8f5da997d0f793931a19877df30004f36ab532dbc9ca101d",
+      "sourceIdentifier": "/us/usc/t44/s1331",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1331/"
+    },
+    {
+      "sourceTreeSha256": "313dcea7a10eb728f0e2413f649b928389963b2bf668d54c89dfbc0e7acc9172",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1332|3a9bc32d12f72516774ac846427bce38802e8b8b8de07a51fee3554bdac89cc8",
+      "sourceIdentifier": "/us/usc/t44/s1332",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1332/"
+    },
+    {
+      "sourceTreeSha256": "33448ccd42dba9e62d63bf4194c5070f246eb19e3312e3c6c2be67cbf6cf4975",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1333|93ab1dd3aee65a2000598075ae34b0fe6e730ee5dec00d657490e81d5b011f86",
+      "sourceIdentifier": "/us/usc/t44/s1333",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1333/"
+    },
+    {
+      "sourceTreeSha256": "cb0db92f11102d56691ec68874d3702d9bc0c32b7c01ad58540e65b1f97d95fa",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1334|0e885efdbd114f3dc93e8ac3c7ea22d3ec445071715f97f8a7b81b08a2092b21",
+      "sourceIdentifier": "/us/usc/t44/s1334",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1334/"
+    },
+    {
+      "sourceTreeSha256": "6607d2845ce55c1166aab867ea3d51704da3308b375c251b94b5313535e8da95",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1335|8d3ea0d9904c357d1ffc7e2901ed12b68dbc64782426d340eb74e0de472de5e5",
+      "sourceIdentifier": "/us/usc/t44/s1335",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1335/"
+    },
+    {
+      "sourceTreeSha256": "75c636db628324d720241138c7ef769ed8c5cf068508c60c5bb403b6dcadcb68",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1336|5b0da705bd913f5c0409ed4aa9b7b6a79faa351fc15f4d8c28d7032173ccc696",
+      "sourceIdentifier": "/us/usc/t44/s1336",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1336/"
+    },
+    {
+      "sourceTreeSha256": "12be049289f406b6eed4a92d51af4d05353e7d98fd9063fc6a7815b67f474c50",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1339|915a74be3bcfb989f532c565cd35b1ef034c6bdcb4122687acd92e4cbaa0ce08",
+      "sourceIdentifier": "/us/usc/t44/s1339",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1339/"
+    },
+    {
+      "sourceTreeSha256": "e0499b7c5a9359eb97200612ad81767e3610bf0983e35fb6e1ba10f0c26b7005",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1340|89187a08e236883aa96b9fab574e705963b6d984210b7209d64609151f2af425",
+      "sourceIdentifier": "/us/usc/t44/s1340",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1340/"
+    },
+    {
+      "sourceTreeSha256": "64f96e8e4bac637052c4707d1b2d2e4d1bd6f3325896015fcfa0e63969678e71",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1341|1ea3e8b44bf0929410bd1687d649d3a1d9532c733c8c2054b2008169da5832b2",
+      "sourceIdentifier": "/us/usc/t44/s1341",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1341/"
+    },
+    {
+      "sourceTreeSha256": "c26db6d48cb87fe90d0a4e8513f60d189962ac4a44bda2bc8653abc860e979db",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1343|f8bc78f43f17ff90a2f4f904cec9fa6fa147924b6159bf532f2c17b2ab8a6eb0",
+      "sourceIdentifier": "/us/usc/t44/s1343",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1343/"
+    },
+    {
+      "sourceTreeSha256": "b6d98162bcc9955612b87e57ca6fba6056e7e674b661db63ae9aa6d261ae23fc",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1344|0d4f2fce83a9e0379b05ca73e8f8bdb4be57df77d10b1e23fbc5cd041971fbd4",
+      "sourceIdentifier": "/us/usc/t44/s1344",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1344/"
+    },
+    {
+      "sourceTreeSha256": "fcf04e27e9bda6cb69bf12999efd556f5bdba5557854796de7d56b0d644cb4eb",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1501|716cb1c6fd11ba2e36735cc94f06b1444a210b855382bbcac15e0104dfb83830",
+      "sourceIdentifier": "/us/usc/t44/s1501",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1501/"
+    },
+    {
+      "sourceTreeSha256": "1ca20df1144a6893d284bf33c61dccb111f0cb3a864c1797f60f0cbf9e836984",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1502|d048066c147fa0318bf5377aaaa62c7186f892c36cfe60257b7e0408872d4b4a",
+      "sourceIdentifier": "/us/usc/t44/s1502",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1502/"
+    },
+    {
+      "sourceTreeSha256": "cc9cb62aec3ac8296ac60d52cb494d2aeeedb5177f41568009880017de41b794",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1503|a07a3bfd0fdef2771ae4637f833096ab208e2b6202943ede6d00b7cb06061972",
+      "sourceIdentifier": "/us/usc/t44/s1503",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1503/"
+    },
+    {
+      "sourceTreeSha256": "d49041d135ed79d246996a4deeb39dda07117ba81c3e670a936a2f176d051431",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1504|67fbbed8165c9ad663e1890be7a54004e4a0256d9f1afb70b1dbae9b87d86db6",
+      "sourceIdentifier": "/us/usc/t44/s1504",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1504/"
+    },
+    {
+      "sourceTreeSha256": "997613d342073a1037926a8e91402ce90b6f21b963190d70b73253bb4d1c023d",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1505|93a3281b417682bc626a7a3ed830ad4c775005e81a2ba7e308f3da88918f9355",
+      "sourceIdentifier": "/us/usc/t44/s1505",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1505/"
+    },
+    {
+      "sourceTreeSha256": "551b46ebd5b0ead3a7b34372481a84631906bd3d5c6b9c3bbb7302df0e5def46",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1506|6ca3b55767e8ce735ee04f8095e250af73e30d71c096302bf9f83a6fd47284e6",
+      "sourceIdentifier": "/us/usc/t44/s1506",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1506/"
+    },
+    {
+      "sourceTreeSha256": "d0ff78f30254995531a17d4247e8902d14a71e9985bf5aababb99d526644eb5c",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1507|e4bff0bcee14c91499058f720ac653a1a78742ff679d391ef5537d4a3f34baf4",
+      "sourceIdentifier": "/us/usc/t44/s1507",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1507/"
+    },
+    {
+      "sourceTreeSha256": "d02e248d999b8fa3619a615d2c284da8a291e728d049aeaab2baca1f166054da",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1508|557c26ac71ef757d76723a1c5ff2e209846b5285015677118a4e4c4dc08c2457",
+      "sourceIdentifier": "/us/usc/t44/s1508",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1508/"
+    },
+    {
+      "sourceTreeSha256": "8dbe57def1322b3c6ec514c95ad203e83b6b9549fb0deb9b8c5569c977f9fbb0",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1509|8b5c9524e5138647c52cdedbe08c7f667606dab6f25466c59a38d56c84777fa2",
+      "sourceIdentifier": "/us/usc/t44/s1509",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1509/"
+    },
+    {
+      "sourceTreeSha256": "2e7e9f39df98cb4f364d0a698341b453712b9a65b5a4087e6f58488a4daa9c0f",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1510|c32ca0492c30f4b4b29e89f8a93528f97c91b238414fc01c7bb662cdc831e885",
+      "sourceIdentifier": "/us/usc/t44/s1510",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1510/"
+    },
+    {
+      "sourceTreeSha256": "593b0b87ba7bd0d1f3e4dd4cdb4d74a8ab20eda1a02d791136c64a1334b69f7c",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1511|10f1d68f70f276cdad1804d0fbf1e0bc393a1aff85f3ba7f2faa9fb4e83946dc",
+      "sourceIdentifier": "/us/usc/t44/s1511",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1511/"
+    },
+    {
+      "sourceTreeSha256": "24780026d0912fc235a3783dcbb22d681c739af272cd54ad74936c88fdb690c9",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1701|0ecdebe269486d0e45cdbd426e44f2cab0b833617c428593cf458be5bdd04ea8",
+      "sourceIdentifier": "/us/usc/t44/s1701",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1701/"
+    },
+    {
+      "sourceTreeSha256": "7dc8de8e24300f8ae1fb516e2df6082c5a40301ccf7cad3fdfde06b1c8ff3aeb",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1702|6bf855ac46469e818480a6313ccea96e948f944106b37fc67a674b1fe22f1fc2",
+      "sourceIdentifier": "/us/usc/t44/s1702",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1702/"
+    },
+    {
+      "sourceTreeSha256": "1a3c87b95a4008c086a76c1a8f2a2868d59cf10e97216522c280176f5975b74f",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1703|9c6b65ba4d4f8d4383b39d085a5008371f71b23e4abf9bbe14d0a45d2ce0e61a",
+      "sourceIdentifier": "/us/usc/t44/s1703",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1703/"
+    },
+    {
+      "sourceTreeSha256": "9139ff8e0a476b539aa762475400f2a6b6379065750571c051cbba0d8f403a2d",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1704|6d9ffa53a3fcbda2570acd79ee792e2b39cc8a0df8b543d8294bf5daa9b10abb",
+      "sourceIdentifier": "/us/usc/t44/s1704",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1704/"
+    },
+    {
+      "sourceTreeSha256": "b32293d01bfa4bcc48424a3c955737423f396d27a7b1624dbcf7152adf0e31e4",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1705|6d89f7a959f828a06ae8359eb3bc0c0eaa128dc499121efc641862c50aaa7ef6",
+      "sourceIdentifier": "/us/usc/t44/s1705",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1705/"
+    },
+    {
+      "sourceTreeSha256": "93b1d77131ea69c2c1f81152e7f42a23d1c4e2a9a4b910456c9e838a6db6f48e",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1706|be375af3f7f6a66ca9766c63d37a307a56f7ee4bd4896b6a7aea21bafbe5765a",
+      "sourceIdentifier": "/us/usc/t44/s1706",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1706/"
+    },
+    {
+      "sourceTreeSha256": "11192386255ac8532974424180586da3697c6d0c67a01ebb1242bcadb84900d3",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1707|2b9ee2502004de5e3904d1b530e790e51fcf76127a53e072eebf5f2d14d592d6",
+      "sourceIdentifier": "/us/usc/t44/s1707",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1707/"
+    },
+    {
+      "sourceTreeSha256": "e5726662b604c777b718a808819b421ead0a0942066906faa581c852874ef41c",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1708|c2b0142a2e06e52c2f86b789fc53f5045fd23fdcada6306a6cf2ea053b328caf",
+      "sourceIdentifier": "/us/usc/t44/s1708",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1708/"
+    },
+    {
+      "sourceTreeSha256": "98fe4336bc31b77c518d29172eebb889c24e3b09ae2f6771610f04037f0d64aa",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1709|7a18051b075e47f09d9e9582cfe81dbfdcfd686009b298ac43f4e47c235ca391",
+      "sourceIdentifier": "/us/usc/t44/s1709",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1709/"
+    },
+    {
+      "sourceTreeSha256": "877eb04601e8b3138fab671fd0d30cf04341ce690811070ac425bfddb22c467c",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1710|7f40778059b8e846fefe23a44786f7ca8d607ab7dca38bd8fd14edaa479c2865",
+      "sourceIdentifier": "/us/usc/t44/s1710",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1710/"
+    },
+    {
+      "sourceTreeSha256": "ac62264645cc2582de1f2d9f6afe59630e8dd14a7aaed13da8c135eb5bfacb68",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1711|aac99d0b45682ad85153fda32a2b1d7eaf32c4b25b1f64ebff311485203aede3",
+      "sourceIdentifier": "/us/usc/t44/s1711",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1711/"
+    },
+    {
+      "sourceTreeSha256": "17ad234f8819e42ca62fa05950e55ade6146a3c12f78be1aae182b23bcbb06dd",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1712|543660314288703fca29642a609c0ca0bb5f2e1c48158645c05e0e40de066387",
+      "sourceIdentifier": "/us/usc/t44/s1712",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1712/"
+    },
+    {
+      "sourceTreeSha256": "537c3dcfa461b411b90eaa81b7bc30405f2b6bfea5de09fe7bcdb014a1eab874",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1713|111906d5455456e42fe2c92eecba9ddd7ebed5f9fa5d6fc84a0e5b8143e00143",
+      "sourceIdentifier": "/us/usc/t44/s1713",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1713/"
+    },
+    {
+      "sourceTreeSha256": "9a763973c41d005562e8e14073ec4e7ce3f9c065eba2b6b34ad7d0b9f27a7a85",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1714|d16eb61c15be6810f978395ce2a5a9f1aeb8acd2ea15498f5fbd458f8f9f7229",
+      "sourceIdentifier": "/us/usc/t44/s1714",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1714/"
+    },
+    {
+      "sourceTreeSha256": "3cea14edda35cef3c50e6e7f01c330519e17533abf90d994d23a4f03d2db14a2",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1715|2ea7c112f8f3f3d4645f5a08ea59460a02b517823ad332d427423be44d357e2f",
+      "sourceIdentifier": "/us/usc/t44/s1715",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1715/"
+    },
+    {
+      "sourceTreeSha256": "0ce8689158b6bdaf84f25e7ff707b7b78f46ff7c336c85c4bfdfa11911e33455",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1716|1020d22cc0a5cdc4c03acb21036cc5549abe3d9edec67b38bbda2c6c05ea2b32",
+      "sourceIdentifier": "/us/usc/t44/s1716",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1716/"
+    },
+    {
+      "sourceTreeSha256": "8762d7c5b46c630e85adb247cb7ff2a72a3a8dc1d3bc8ce52899003dd3e5d266",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1717|be34bf9a52340212551e7f7ee11d886404c60216ac59cf4641a81779f413e568",
+      "sourceIdentifier": "/us/usc/t44/s1717",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1717/"
+    },
+    {
+      "sourceTreeSha256": "a335b78fd47a37162690e9a3529353e174f1bac103a33ef0c688a04cff2ee943",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1718|bbc11ac270a6f903d47943034c9a2b85bf17fbbce9087376fc4fcc14d514eb18",
+      "sourceIdentifier": "/us/usc/t44/s1718",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1718/"
+    },
+    {
+      "sourceTreeSha256": "5ef64db01b7734c3b9d5491445990a2a3aa8cb439caca5ef91a48710a9aaa99d",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1719|0b98129fa568efc780be35ae0a85ce8bbae55a0001fba95f0c184986ee909ae3",
+      "sourceIdentifier": "/us/usc/t44/s1719",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1719/"
+    },
+    {
+      "sourceTreeSha256": "beb43f10396abe5dcddaad3fe67bc296202f2d7a3cef6850061262623b1c1082",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1720|cc2573d74c4c68695ddaa02d9dca0e577d29b3d358394c0cb8cb4782cc3d2c5c",
+      "sourceIdentifier": "/us/usc/t44/s1720",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1720/"
+    },
+    {
+      "sourceTreeSha256": "0831b869c28b90b0633dc29c4a1080e9b47191474bde1d620542e2a375a69149",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1721|9073fb3e8e1ea56a288610c152d7335b8eda8628d854b908ea75d64a285c4b03",
+      "sourceIdentifier": "/us/usc/t44/s1721",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1721/"
+    },
+    {
+      "sourceTreeSha256": "7038dd2cb1abf9e396f830eeb070e1faf6f543429f81bd8cfe55feaccee5cc5d",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1722|02a520e8969cba4e30d7ded491678866179f3974f817f1b8b6361735da2249f0",
+      "sourceIdentifier": "/us/usc/t44/s1722",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1722/"
+    },
+    {
+      "sourceTreeSha256": "aee5004f71e9de30e477c3904c4b0df7fa39b96f35cff7c7a69105b64d79aa5e",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1901|04b874abc7725a70fa9df1ae2e46d213f2de596508e96bdba0a1f9bf8e280a73",
+      "sourceIdentifier": "/us/usc/t44/s1901",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1901/"
+    },
+    {
+      "sourceTreeSha256": "e552210f3fd4cb4e63938458f06f419ef2cc656ff4772cd074a3d8ede07f8a96",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1902|9b0e1f60331bab26ff999e99e052e9309a82d7babe51f0c3e039e508d3e3df7a",
+      "sourceIdentifier": "/us/usc/t44/s1902",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1902/"
+    },
+    {
+      "sourceTreeSha256": "429e1b4b5531c2aade7b17e34dc23eda4d97773d5e59cf4c70b6fa4e4761edbe",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1903|ed7fabca1b53df6605bf4d3cd896bc403beb32bc6a8271cac0feb1638dd7c331",
+      "sourceIdentifier": "/us/usc/t44/s1903",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1903/"
+    },
+    {
+      "sourceTreeSha256": "206f6412ec9d3d96ca84d48888f22394cabbe203a22b4b324783e488d18dee16",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1904|6d5d80e0864156455b3a48d2bf75c6d64f8d78ffaa5f17be43268093d2925514",
+      "sourceIdentifier": "/us/usc/t44/s1904",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1904/"
+    },
+    {
+      "sourceTreeSha256": "cb13c5c666550cc324f63587016d324c4e8bdcc9bac0575668d5279f470c61c0",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1905|32ce50c4bf7b8e4a097b3d3470a7197521b0c97a141f9052435ac2905eeb935a",
+      "sourceIdentifier": "/us/usc/t44/s1905",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1905/"
+    },
+    {
+      "sourceTreeSha256": "efa17ae2757453d09b0185d94f64a21ad67396054cd2e37a3153f65f7281987e",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1906|a4c4743dad4c82a12282b9ca3001716bcc72717388597429bc701586baa89027",
+      "sourceIdentifier": "/us/usc/t44/s1906",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1906/"
+    },
+    {
+      "sourceTreeSha256": "b1be2c5d7f975bb2dac6d7a732a220345d6668031d6c7c879144d811be090f34",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1907|7b2b6d5f60a0e2f5d15ba2e78eef27daad557ca6cf5812a7bfb50aaa45d37e17",
+      "sourceIdentifier": "/us/usc/t44/s1907",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1907/"
+    },
+    {
+      "sourceTreeSha256": "92c798da9775e9418cfd0ed81313a6faba3e72cd4ead12d4334b11fbd9a55dbc",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1908|8f493937b1cdf204d938d689194a858d71ce07cace167f02bf60cbba51525e65",
+      "sourceIdentifier": "/us/usc/t44/s1908",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1908/"
+    },
+    {
+      "sourceTreeSha256": "d2f825f94c24aacdf6b3c54fa5200cdeb63633a575fd089a140e0ff039eb4087",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1909|764f7a16d81194e14001da670b3321781f97c2d58a1489a6979c4eb58a99d3cb",
+      "sourceIdentifier": "/us/usc/t44/s1909",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1909/"
+    },
+    {
+      "sourceTreeSha256": "35c0ddcf988c7cf83b1d9e117d11ac18e5d4e249061a7c5b96ee69aad94d7af9",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1910|a6e2e99d0f44e99909b3aa4a853f4ae78834547ca61308a2acfa736ef3dab3c0",
+      "sourceIdentifier": "/us/usc/t44/s1910",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1910/"
+    },
+    {
+      "sourceTreeSha256": "536dadadace2f954f45e0faf26f7f9e772a1c8503ba9ebb9553fc2a31e5dd300",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1911|28c999aaa5d2295eaf4fc9c8c103d5f6782b4544cb21b67b11168a7bec7bbaeb",
+      "sourceIdentifier": "/us/usc/t44/s1911",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1911/"
+    },
+    {
+      "sourceTreeSha256": "4b2c7b2fb16958675cabe65d6178f5b99b91cf71e578774a43077fadc8d08cd2",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1912|ed001459f168f922ae3ba5a0fc6fa47344b98f417450e3ff8e01d3805556cf96",
+      "sourceIdentifier": "/us/usc/t44/s1912",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1912/"
+    },
+    {
+      "sourceTreeSha256": "a91dd79e2544988dabec96e1184fb5a00b57553bf82b3a87feafb7d08fb87450",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1913|d0f5514b77a20707eb79f051172215600a0af812ef50ac621e2d9865f283d34f",
+      "sourceIdentifier": "/us/usc/t44/s1913",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1913/"
+    },
+    {
+      "sourceTreeSha256": "4f3dc7288cf33cd1d90e5a3a72323c046b53cb1f59fdc9efc091eab9b7a0aa59",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1914|add6d332dce978eda8f39d01183442a3b5d155b5b7c9c2a604486b1a8b9e3c5b",
+      "sourceIdentifier": "/us/usc/t44/s1914",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1914/"
+    },
+    {
+      "sourceTreeSha256": "3d130addb3597d1d5bf874914fc245a2c44e800d98907ec5e1f990b2a8b2afad",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1915|c8b730161c4238a74f8e911028c940c331041526199372d3e51597e18af20058",
+      "sourceIdentifier": "/us/usc/t44/s1915",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1915/"
+    },
+    {
+      "sourceTreeSha256": "284cb01eb7185f1c67abae0c2f1adc7e941ee34b9d0eb659fbed7067f222667f",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s1916|42d93ec801d0eb2e452dc88b878678f49a607c4538855e29ed10945f7553d92e",
+      "sourceIdentifier": "/us/usc/t44/s1916",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s1916/"
+    },
+    {
+      "sourceTreeSha256": "a73d537b6170a863135d5336727094c149f022078ce3c632861eed665fbf6cfc",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s2101|cc70ac00a093fb489c623e20841e9235231ae27f7934c12cd21d222aa415ff41",
+      "sourceIdentifier": "/us/usc/t44/s2101",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s2101/"
+    },
+    {
+      "sourceTreeSha256": "dfc48bdb3672110c499a0b7d8f5ee23c86df180b7a2e70f2d3c7a43dca59bb6d",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s2102|a3b1883b97eb67bb0cb21946d50618b916359d65bdc961679f4a0dd71c5b9b26",
+      "sourceIdentifier": "/us/usc/t44/s2102",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s2102/"
+    },
+    {
+      "sourceTreeSha256": "6bf3e448927ecfc76486f53928f6501d9d1e50b541a1a193630965ff2fe3f91a",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s2103|cd865a20b8a098b250ce5c790570cee9ac1b5b3fe6a4d2af744c897b6f2691a4",
+      "sourceIdentifier": "/us/usc/t44/s2103",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s2103/"
+    },
+    {
+      "sourceTreeSha256": "910dd6f7040da92fea54547902a1a952ce682644a54a904d8d6470ba47f3dca2",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s2104|3af8494820e4761612cb3c0655c48a52b8935b8eb114ecb3c36807ef21586e62",
+      "sourceIdentifier": "/us/usc/t44/s2104",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s2104/"
+    },
+    {
+      "sourceTreeSha256": "3d8afc41d1a5d6acc77bacf2bf233e37fc2a23cdf891be01938a95d30998c437",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s2105|e42f94c40639c0fcdc78de4de46f39df7d302835df84ce35e62251bb5fde0465",
+      "sourceIdentifier": "/us/usc/t44/s2105",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s2105/"
+    },
+    {
+      "sourceTreeSha256": "10e229fcfc4102a7d8ff7fbed3b07717dc58ac0a00a640074939d7ddcac4a4dd",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s2106|5a8fa6b9011bde433c7a5c01f49c5b94fb724f46f0edf4f31c5ec8eb7bbb0fd0",
+      "sourceIdentifier": "/us/usc/t44/s2106",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s2106/"
+    },
+    {
+      "sourceTreeSha256": "43f48c8dbe4a8d922e221b75f2ecd31ef37f7301115edd7327c536f0ba8f3039",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s2107|e10357e95404add213551ecc363f37ffc436d098525b0336ded376d11b937979",
+      "sourceIdentifier": "/us/usc/t44/s2107",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s2107/"
+    },
+    {
+      "sourceTreeSha256": "6c465802a7dbcebe49c523b90afd805f4b99be60b6f38d64e7aec97b6913b10b",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s2108|ea12e01de7898b10e2eb136daeea7a7e40a398df84c0e846c10debcb35aef785",
+      "sourceIdentifier": "/us/usc/t44/s2108",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s2108/"
+    },
+    {
+      "sourceTreeSha256": "0809a1c16ce05b5bf50e94caa9e5acba43955977ffa8c5e7fe385d5de4065c1d",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s2109|5af2e19c846c41d5deebafcd8d716495a7f234ab7f0322e13f30aeb7a22919d0",
+      "sourceIdentifier": "/us/usc/t44/s2109",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s2109/"
+    },
+    {
+      "sourceTreeSha256": "077b3dc3d34070cb5ecfba73ca033fe2b15d0b5ae37aeebf9f08d6695d829789",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s2110|f700abf966585f6bc53b1219cd019e32147edbc5a010db27f12f7df3eed80a35",
+      "sourceIdentifier": "/us/usc/t44/s2110",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s2110/"
+    },
+    {
+      "sourceTreeSha256": "8a126e16159722d10cd3652838105ca3dc2f89c52deb9600c220daaab14a45da",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s2111|1eee53f84056ca5a9628848a7f6bc80bb53918c8bde5c2a2705b89fccf931b4b",
+      "sourceIdentifier": "/us/usc/t44/s2111",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s2111/"
+    },
+    {
+      "sourceTreeSha256": "87bd6dca1c351df4de91d5ea31675f58c8a14dc0016adee50dc64eb288c37cbb",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s2112|6a2bdae52b8a62591c7f591b855bce85fc056150d7707e5d7db7c590910de1a3",
+      "sourceIdentifier": "/us/usc/t44/s2112",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s2112/"
+    },
+    {
+      "sourceTreeSha256": "4c968d143921dba2b0b06d2abd18d7a453a350e599d8db23644bf204672239a1",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s2113|507b2f0f0f8a72b6b0b4ed588e37b2a6e7161073544da2b72c36a6aa3e29d090",
+      "sourceIdentifier": "/us/usc/t44/s2113",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s2113/"
+    },
+    {
+      "sourceTreeSha256": "9b2e323f15a24b5a1331a8d69065457c45517f2091209e37ea86967b42d323a3",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s2114|83ba496c8b188bc807aa828151f30e58704a39c882ad729e1aed070f4db63a28",
+      "sourceIdentifier": "/us/usc/t44/s2114",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s2114/"
+    },
+    {
+      "sourceTreeSha256": "8ebf220772bd2053f0855e8e69bfd5b5cea4935574ab3b6aa4230a1c10c6cf7e",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s2115|af0d76ac6dbdd364a619d4ae213fe0c9ebce089c06ef5bd921bb3456926e937e",
+      "sourceIdentifier": "/us/usc/t44/s2115",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s2115/"
+    },
+    {
+      "sourceTreeSha256": "4dec0194cd9f1ec2ac5e86b3382dbc01d6487c09284009a41ccc11d7ee972656",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s2116|5ed6939fee2c4ceda45a993c49f5bcaa8fd4a2d5d0aaf13c205a9f7c52133c16",
+      "sourceIdentifier": "/us/usc/t44/s2116",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s2116/"
+    },
+    {
+      "sourceTreeSha256": "b7462409217c844c2d31a19a2dd5266a4241c62586f65285234d97c904664d99",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s2117|47b951ad24a7fbbb15c3ed23b2929db6541cfef2483d77b835055338f740fa02",
+      "sourceIdentifier": "/us/usc/t44/s2117",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s2117/"
+    },
+    {
+      "sourceTreeSha256": "a672c60db6341fa597db85b45acf08a62b0cdbb1e12eabe1c8fd5c82a88f9362",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s2118|b4643b7e8feaa5937338333b9bebe43154d205e53dde160a64dc8eac7b831610",
+      "sourceIdentifier": "/us/usc/t44/s2118",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s2118/"
+    },
+    {
+      "sourceTreeSha256": "bd3bbf76c8d8b82e180cc55f60d6c275f59f801be05fb175f03018f4a770508a",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s2119|26349567c5ddba9d48d96e9dd4dcd69b44e0d539a5c953875fe0f1ca53113142",
+      "sourceIdentifier": "/us/usc/t44/s2119",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s2119/"
+    },
+    {
+      "sourceTreeSha256": "91e070b3f34a1081a2e77c6bff74d531647062aeb9091c959480117e0272fe26",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s2120|1eac3a2baf39328838712cb48de34b5719b8b0799ad432aab2f203c6a4a15b8d",
+      "sourceIdentifier": "/us/usc/t44/s2120",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s2120/"
+    },
+    {
+      "sourceTreeSha256": "464f539e68ffc128d6a21646f30dca468ce237ecefad28c52d1d88a90540ec3d",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s2201|87a49de5d6cbb54e1a6a37b758efe70e6afed1e3ed4a72f5e74f8f75e84f6a4f",
+      "sourceIdentifier": "/us/usc/t44/s2201",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s2201/"
+    },
+    {
+      "sourceTreeSha256": "684f19894fde2b6416788a9cac40c579675c62fea994dce9f8d193f975783f06",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s2202|7dfe3997b85033b3e03f35d2a771fd8ec7b614bfab1e9cbecc2a976c92e02981",
+      "sourceIdentifier": "/us/usc/t44/s2202",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s2202/"
+    },
+    {
+      "sourceTreeSha256": "ae3e6f07788ac88364f69f95940915cdfa6fa2f6bff603efd47d3a1147a902d3",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s2203|ab87023a74687f97aab767e1d75f05c19726138f487d86bcecda9072391ece80",
+      "sourceIdentifier": "/us/usc/t44/s2203",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s2203/"
+    },
+    {
+      "sourceTreeSha256": "42d7aed9c84d65825c7437788a8c6895f58cd7415ef56441c9c08afe0340e4b4",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s2204|c97e88d6f7d2a3e67fc41b47d552e581992b0c69cea0c254171e3a1bdbac0d52",
+      "sourceIdentifier": "/us/usc/t44/s2204",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s2204/"
+    },
+    {
+      "sourceTreeSha256": "ce658968fc3c7ef65342177f0902fbe3e6dc3fa55c6bf5180bfe054b5b432118",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s2205|92800f6c26af757f450b3b5cb43ad2c08b1442992b3dfc0dc2a7c3d228c7a2ff",
+      "sourceIdentifier": "/us/usc/t44/s2205",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s2205/"
+    },
+    {
+      "sourceTreeSha256": "e423a4e2912e0da6cd3a82fdd6528e83e6ed06fdd16cad755820876b0023ca8a",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s2206|98fa576f0cc09be7264d345765469d51c07bd73187f815cb7eaea75561dc49ae",
+      "sourceIdentifier": "/us/usc/t44/s2206",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s2206/"
+    },
+    {
+      "sourceTreeSha256": "f89301176aca45adda43ef2cdaa02c626cd73706d67cf91064031c0a5814cf00",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s2207|ed7d474374e428e6c51c3023c05e4edfb87d4240c44d36da5a36b490e96348ce",
+      "sourceIdentifier": "/us/usc/t44/s2207",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s2207/"
+    },
+    {
+      "sourceTreeSha256": "18c6ebecbfd18b8b825f301f4eca5a1dad2774e986f788726e3e6123a0bdb8da",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s2208|e9adf38aa6029cacef442db04281bd150e4d4659302b31e0527cf08e17ccd183",
+      "sourceIdentifier": "/us/usc/t44/s2208",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s2208/"
+    },
+    {
+      "sourceTreeSha256": "e67a36fc0baf50e0d47a8af6ac79a40a8bc25a01175670461a9e14f51df098e2",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s2209|5a0cc29122daeafd867ac03b5732b233d79248418205e9905b092af4962f1ff1",
+      "sourceIdentifier": "/us/usc/t44/s2209",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s2209/"
+    },
+    {
+      "sourceTreeSha256": "9da74e13999324d42e7d1df0caeff4f479c8fdcf68ca9df2e93d1ccac63d71c3",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s2301|14a0caabc50de33b193c64dd330cb483610a591bfaad94de5d23998ed9ad0fac",
+      "sourceIdentifier": "/us/usc/t44/s2301",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s2301/"
+    },
+    {
+      "sourceTreeSha256": "1319dfff7f7bf9703b0522db9c0de0273c847dcbdd25011c073b267f73f523d2",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s2302|c33669246241904e3acbe92fe387695a92ef5df90ec2663ebd9918da230dac15",
+      "sourceIdentifier": "/us/usc/t44/s2302",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s2302/"
+    },
+    {
+      "sourceTreeSha256": "f77cbad46d5f1d48d961e0a07905e202f57a861c463c15c937a934bf6d5782e2",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s2303|88d34f1ee94e29000536bbee260dda9053ddde598fd45586b0af8fed24f51984",
+      "sourceIdentifier": "/us/usc/t44/s2303",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s2303/"
+    },
+    {
+      "sourceTreeSha256": "0ab6058b025254163dd2d5bb2ea50b243ba01d293d13930f5a5d8996e6f11feb",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s2304|ab30a48da3fe6b04766bd2da108bcaf6453cbbf798d2897640a41f8e6cf37913",
+      "sourceIdentifier": "/us/usc/t44/s2304",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s2304/"
+    },
+    {
+      "sourceTreeSha256": "11ac2d1632f5ac778d0001113c300f7ab25acaf5a2b5e3303a96da605e0a73ca",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s2305|689f695f1cd3b02100dd087cd9a60b8db08dab7b081d9e8eb298ab03d5097adb",
+      "sourceIdentifier": "/us/usc/t44/s2305",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s2305/"
+    },
+    {
+      "sourceTreeSha256": "2f6d4962f0abf8328e763980969b937733d0bb4b946a4d106cfe4dbf44316a21",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s2306|d20d91491b1d8f5387220c049777e57c8fbf39ee99de6e7ade1a98d46f65a75e",
+      "sourceIdentifier": "/us/usc/t44/s2306",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s2306/"
+    },
+    {
+      "sourceTreeSha256": "a829ea2f8538d6fcd562f8c31fc60bdea2f2e9fd83977e8eb9dc07709ae63238",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s2307|25c85b99cd91c3d7a6f891b1930d3a139e4ef367b5a777225dd080e2985bfd1e",
+      "sourceIdentifier": "/us/usc/t44/s2307",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s2307/"
+    },
+    {
+      "sourceTreeSha256": "baf41bbfcabee7232bcb70e98a5fecf6afd27c1380df63a0f2a6fce5fa8b1543",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s2308|ff2f2f37ac7c8d23b28b84e3556c4aebbbf17da57ab4b1529ab555e07b5d3808",
+      "sourceIdentifier": "/us/usc/t44/s2308",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s2308/"
+    },
+    {
+      "sourceTreeSha256": "29c6d707fb1db2349ea74db635ac3181a0ab019257b4cfbb74b75d503b08bd07",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s2501|8949b3e5d3fe371634ab59122b7cacc0b47d6e580849e1c8ece5068ae44a996c",
+      "sourceIdentifier": "/us/usc/t44/s2501",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s2501/"
+    },
+    {
+      "sourceTreeSha256": "f222b87c40239f0d50976826e0bc9d81b4fa4d6c0b6f6630c8ba0dafebc7d5f3",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s2502|79eb9793dc32ec9cb143a8f2721dc4197cd14f567a7b01cecc4088ab80d00863",
+      "sourceIdentifier": "/us/usc/t44/s2502",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s2502/"
+    },
+    {
+      "sourceTreeSha256": "f947141908f2b910a94161d57350eb431e23eca742e027d9052c45e5a0f3f901",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s2503|dc1585df2cc7ff80da2854c1c65cc2f6c44548cb411c62014833d797ee5933c4",
+      "sourceIdentifier": "/us/usc/t44/s2503",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s2503/"
+    },
+    {
+      "sourceTreeSha256": "36ff8f3fdf5b74832fe054f3bf876db6cd55028ff29e4f71062a0c4fa95c40f0",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s2504|2d5d7499af17c17c3be4380874322d2b196cd2ae6a927e52dceddad3b63ac8ef",
+      "sourceIdentifier": "/us/usc/t44/s2504",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s2504/"
+    },
+    {
+      "sourceTreeSha256": "631d63f1975a4957d466f5ecec1b8c69f38c3f3f9b5275865a3cf3473ad8892c",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s2505|857cc51e5bdd2d6ddfd22bda18c5cc34167bd0559fc7a32834fef431e0912c7f",
+      "sourceIdentifier": "/us/usc/t44/s2505",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s2505/"
+    },
+    {
+      "sourceTreeSha256": "33e145bf6f1edc51a28e522dfc00535952f8aeef12b77fb329873808b224a1e1",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s2506|9e3d1e7c85b48a3ec47fa8cf833dcc1d5001b8197fcf00774f74889f097a88af",
+      "sourceIdentifier": "/us/usc/t44/s2506",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s2506/"
+    },
+    {
+      "sourceTreeSha256": "a6d37f6cbb111ebcd30e9cfa4981526a47876373bab28f8585cfb2991d99fefa",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s2701|5249277a10657e465ff09034654fab2f1e95fbd9ba3b18fc6f1a9c4969a5f73e",
+      "sourceIdentifier": "/us/usc/t44/s2701",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s2701/"
+    },
+    {
+      "sourceTreeSha256": "33b572710d1d9656609e4e0cafb9db61886188f020a09c7a188386b48ea0143b",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s2702|60ff6efccc12d295a343cfab38cf3f17b7fde58457be90aad135b07efd36faaf",
+      "sourceIdentifier": "/us/usc/t44/s2702",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s2702/"
+    },
+    {
+      "sourceTreeSha256": "2c1886423c555f08b0c53203739c107f28b5ad990f463c731eb182940084225b",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s2703|7e98cca41c736b8f316bfbcbdaac74f92981a190e6e41a1199ae60bb4d2175dc",
+      "sourceIdentifier": "/us/usc/t44/s2703",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s2703/"
+    },
+    {
+      "sourceTreeSha256": "69448640bb076c7582c488bbd096240866953094072fc6b50cf1cef90e3dfa66",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s2704|9b54055a37c6b02d081a8483ae4adcccfa1a968031256223822e1cedceda48af",
+      "sourceIdentifier": "/us/usc/t44/s2704",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s2704/"
+    },
+    {
+      "sourceTreeSha256": "c5eb14849fb2d6dd2476404bd8648393adde880177df0c7e10b81eb6261e3e57",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s2705|0f07d6d4bb509a6927960c65fa2635382c904f670a19d4b8d86c2139a0e61775",
+      "sourceIdentifier": "/us/usc/t44/s2705",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s2705/"
+    },
+    {
+      "sourceTreeSha256": "634f83a6764698ca6e591d3bb6df24163ab6ed5cac78d03d5ee8aa01e167a2fd",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s2706|8f215ecda302daccc16c5421cd94523e8bc891dd9174941f0ec468ac7a0b26ef",
+      "sourceIdentifier": "/us/usc/t44/s2706",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s2706/"
+    },
+    {
+      "sourceTreeSha256": "2687d054ccbe4e3e3181d096fc9aa10b3f95db9f696f22cd63d7876c6c7810a7",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s2901|b8ee13eedd9f429e8f96f3070cea153e8825ba713f44fe16bd1a462a2266b57d",
+      "sourceIdentifier": "/us/usc/t44/s2901",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s2901/"
+    },
+    {
+      "sourceTreeSha256": "9ed973aa134b870910ea4422a0136b9fb11fdb498289828dfcaeb428bc21f2f7",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s2902|402a07018c6a4b2b4ed1213d3b18436b3b8959cadbaefcf43de9d01c32cd0927",
+      "sourceIdentifier": "/us/usc/t44/s2902",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s2902/"
+    },
+    {
+      "sourceTreeSha256": "061a0884b18ce42d03017f14dc30879c81d4ad9eda197c42bf4f104b81563405",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s2903|a764c8847c83bf5b8c55d7c12835fd6d1313ba83280f66ca1ec042daad685494",
+      "sourceIdentifier": "/us/usc/t44/s2903",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s2903/"
+    },
+    {
+      "sourceTreeSha256": "87a3114a77871d8768484e8ae8a7de0aa8454042221aedf5c2dab8f2a3c9930b",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s2904|274d765c90a964d09b3f57f54f5a3522e4933a0256ca612eaae95de41380fac0",
+      "sourceIdentifier": "/us/usc/t44/s2904",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s2904/"
+    },
+    {
+      "sourceTreeSha256": "8a646429f03135d74b237be8c337a5d24d2c5a85fca7946e4362e39bf7cbf65f",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s2905|bf2dc96f5f20e3f24bc53426a214d75b7b7f32c34834da1187eca1052f7a0d0e",
+      "sourceIdentifier": "/us/usc/t44/s2905",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s2905/"
+    },
+    {
+      "sourceTreeSha256": "fb1b87747bee7f4103a43acf2166d8eae706af3a5cf31d977ed9a2afb48caddf",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s2906|185710227b3a0fe6e8530f8e03a74c17262d3b447ffa7fea6f1c378ab1ed3648",
+      "sourceIdentifier": "/us/usc/t44/s2906",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s2906/"
+    },
+    {
+      "sourceTreeSha256": "400f1afdb895e51225b54efc4d27b126bfc4004a77fe018efb0876c200cd500e",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s2907|a0b5b73a668e8472a00be0e63e7cf3b1507661d052c2a7a7e29852971b348cf5",
+      "sourceIdentifier": "/us/usc/t44/s2907",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s2907/"
+    },
+    {
+      "sourceTreeSha256": "0421380ae3641b8f55e877131a77b648eee38c000d1fc71a870a6412fbe4ead0",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s2908|e34fb6dd1607f416c8a301cd44dd2e5402908932fae246f33fbf7b1eb0316d16",
+      "sourceIdentifier": "/us/usc/t44/s2908",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s2908/"
+    },
+    {
+      "sourceTreeSha256": "a7d277008726ef3d0ebd2e26ef6e0cd2673da464a4b92f02981249677330634b",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s2909|6d19a0c4d89afc3f1e098dcc88b283e6fdaf060c1b1dee54e2acb1326a572f48",
+      "sourceIdentifier": "/us/usc/t44/s2909",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s2909/"
+    },
+    {
+      "sourceTreeSha256": "525c05256ac1dfdf542a350684733741f977fbaef100bb8bcd028a3e7f2d586f",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s2910|4a808eadfbf562a4a03e341b4e76f491223e346820717a3330f19fdc5385f300",
+      "sourceIdentifier": "/us/usc/t44/s2910",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s2910/"
+    },
+    {
+      "sourceTreeSha256": "a9a319e725c9b2cba39c221db477462cf5d32d67a63d9d0641e2aa16e7345db4",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s2911|1543948493a682abf623b7e7f2a76863e465b4bab3f26a1f4586c96e18464606",
+      "sourceIdentifier": "/us/usc/t44/s2911",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s2911/"
+    },
+    {
+      "sourceTreeSha256": "17dfa94457f438f9996a174bdc5aa6baad05318f68ebe0a4f5f3f4145f58267c",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s2912|0116039ebd6a716cd527f62d7a42876cae9c8ace2356492a49a2c32735f202c3",
+      "sourceIdentifier": "/us/usc/t44/s2912",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s2912/"
+    },
+    {
+      "sourceTreeSha256": "ad05473df44e667296f072f3afa22b983afca38f48f79869796e6cac04b4e3a3",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3101|08dbfd7961580c48f213d5869e809dcd3384883ec789f4cd3620d11a73f7ff46",
+      "sourceIdentifier": "/us/usc/t44/s3101",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3101/"
+    },
+    {
+      "sourceTreeSha256": "ec00f2c0fd232f75e6e8b41612046f1e3ac60e7f6b6a1e06153273062e90a6a8",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3102|395f75615ec3c657ef1ab793be0798e56e817432a74e4231e44e7c583b7fceb9",
+      "sourceIdentifier": "/us/usc/t44/s3102",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3102/"
+    },
+    {
+      "sourceTreeSha256": "4ea1afccd7f6b462bb21c1b0712e848326429396431d05f1564e25659077af66",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3103|060f51626f2634783c1741fd0c7e19de120145aedc7afed48f7f2399f351e2f8",
+      "sourceIdentifier": "/us/usc/t44/s3103",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3103/"
+    },
+    {
+      "sourceTreeSha256": "8ad7ae685c93126b721b8bfbd33beead9874db649d3c0996f101efe6e89544ec",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3104|45b994543f9eaa63cf82206db1800a17d160cc4d29b1d89347b752fb3b821aeb",
+      "sourceIdentifier": "/us/usc/t44/s3104",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3104/"
+    },
+    {
+      "sourceTreeSha256": "54a205ef0387333556c75a73aeb53e6054b80f4717b532526e957c240d3f958b",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3105|e5352c365fac919d5a22eeed28fee12aad75bf4797a2eb2af51d432d6e5c8174",
+      "sourceIdentifier": "/us/usc/t44/s3105",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3105/"
+    },
+    {
+      "sourceTreeSha256": "2355bfe1cd76c31239a154634216991b43559c2819bb9114829aca735488b368",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3106|529c8641ddbb5af434e1844ec7ceb771bcad38f5aef7aa0c026d3236b8ede764",
+      "sourceIdentifier": "/us/usc/t44/s3106",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3106/"
+    },
+    {
+      "sourceTreeSha256": "0e580167d89ce5c0656b52a4971c2b3f4bcf8f6420f61e0164a8bbb7994bc633",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3107|b64dea6a4a1bafb6e446aa479b7df3e6ab714963a2a9b528eb96ff52035b2a8a",
+      "sourceIdentifier": "/us/usc/t44/s3107",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3107/"
+    },
+    {
+      "sourceTreeSha256": "d642293e0dbe6b7c7e9966f3a5ca4eaf932d8c27d4270611008f2754e9fa4fcc",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3301|30fea87f71bc5c2fb5abe273a54cc668a13cda81b3f8c36fd0a3dff1b462e0b8",
+      "sourceIdentifier": "/us/usc/t44/s3301",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3301/"
+    },
+    {
+      "sourceTreeSha256": "ed6227783e9c26b636a3bb69a18aea9c7eb513e38e3c5a2af2d15a2ee4bde40f",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3302|2cc684547782629aba34fdf964fd05cc3600c00a6f98fec54a30bf0f0bfb103a",
+      "sourceIdentifier": "/us/usc/t44/s3302",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3302/"
+    },
+    {
+      "sourceTreeSha256": "6bc8b451f060ad40c04c7e4f3e9757d22945e02b1dcb3ee26d4a7ac66fbb0fc1",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3303|5915f17c77cc5fb9465417bf847d459fb958a7c99da02030b47ae7561f66bd5e",
+      "sourceIdentifier": "/us/usc/t44/s3303",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3303/"
+    },
+    {
+      "sourceTreeSha256": "8bd459dbf8fc94c4b6d2e028d0acdb34bfc0ad5a5894939f5634f165a587fe20",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3303a|14c0a6676823b278d2bf7c6f808230eb6ddb4f0df309ca9f6606c65e77247356",
+      "sourceIdentifier": "/us/usc/t44/s3303a",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3303a/"
+    },
+    {
+      "sourceTreeSha256": "0b6a4dd5d65022c906ae069a7e8adcf6d2d1edc0dd6b882f86d754540a333ce9",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3308|ca7ebf8e0e14724261ef5e57a4724d218f66033ae09734adf4f503e864e39456",
+      "sourceIdentifier": "/us/usc/t44/s3308",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3308/"
+    },
+    {
+      "sourceTreeSha256": "4598102e9fb566838f729d42a882db8eb2fdfcfc9b186e6e3fb3a14e035065fc",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3309|98d0b51181fa64e74c83c0a6fe9ca1318e4d4983d1f919b68be7f727d4c1d267",
+      "sourceIdentifier": "/us/usc/t44/s3309",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3309/"
+    },
+    {
+      "sourceTreeSha256": "009f283a43d756a2145154d753d66e47dd0650fa2e75f443341ec4584dc37049",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3310|77895597f4d5692091274fff421a3e67913eef2a2dd65448efa62292d55b4716",
+      "sourceIdentifier": "/us/usc/t44/s3310",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3310/"
+    },
+    {
+      "sourceTreeSha256": "3861f01c6193f2a5f353dbf5a318acd17f8eae14223a2d20843c41cb2bf62dc7",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3311|9072b5384c855b234a86b0e8f621331d59e8e9fb66f96ed2ee9d48a1c9f79d7a",
+      "sourceIdentifier": "/us/usc/t44/s3311",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3311/"
+    },
+    {
+      "sourceTreeSha256": "178d2848ba877fe46a6ab250a3e590b57e8d6008b827c55bc10547330c574b03",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3312|3b13b67d583a596115ef217a9f85ede82ccf4026c0119c1b3afc16f117e320f7",
+      "sourceIdentifier": "/us/usc/t44/s3312",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3312/"
+    },
+    {
+      "sourceTreeSha256": "131a3f607a32115001c7a254f88971cffee97b078c33f454283c50f6cd67fc6a",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3313|6f9b049fe2531ea8f29ef19697da91541aab03ceb6e6852b4adc1edb7ee0f355",
+      "sourceIdentifier": "/us/usc/t44/s3313",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3313/"
+    },
+    {
+      "sourceTreeSha256": "00fe3ef03246ae0b918800dbf6d94eec009b49f392b2088e60f39a1000e7a667",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3314|b205206c54e6b511a5a054a803076a52b74b0ec267959548f69a802e9df5b029",
+      "sourceIdentifier": "/us/usc/t44/s3314",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3314/"
+    },
+    {
+      "sourceTreeSha256": "2ce99b0af2f13f6ef283a548fd0fde744fb76213c8224c329e7bed106c11af23",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3501|478b206e5cc278060391a553a16cae51009ff39d340581aac80073f3f846e153",
+      "sourceIdentifier": "/us/usc/t44/s3501",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3501/"
+    },
+    {
+      "sourceTreeSha256": "4f1267466a8dba379f815e3055bdbc35eacdf6241bd7e23748746ca6cb3d81a3",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3502|b7afd25c38b3fe000d52401bc3e7cc6402ef943888d48973388603138956e8cd",
+      "sourceIdentifier": "/us/usc/t44/s3502",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3502/"
+    },
+    {
+      "sourceTreeSha256": "e6e133644f06b837a986f66941daeef033e206c792978b0727c67b040eb511c5",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3503|97ded28d8bc01040e7093180725be30caacfb1c431e94626871906932ba15dbf",
+      "sourceIdentifier": "/us/usc/t44/s3503",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3503/"
+    },
+    {
+      "sourceTreeSha256": "7140525e04cc699627ef71321bf49b09ae153129ada47bf62e344cf9a190c0ae",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3504|55965ac5c3b00dc331201f8bd3a8032f264ed13012a9832e0d2f11d3dfbb639e",
+      "sourceIdentifier": "/us/usc/t44/s3504",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3504/"
+    },
+    {
+      "sourceTreeSha256": "095948c9348bc48f6baacfa6ceb642949f953cf3549fb819b978c10614938ced",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3505|9b89ab929e720c9b7606a6b36ea2a347d0e6e7210ad41ebaa08735fc971c6a31",
+      "sourceIdentifier": "/us/usc/t44/s3505",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3505/"
+    },
+    {
+      "sourceTreeSha256": "e77f73b2a8bc7863cda71a1637f61245dfac330be0407854c6dafb8f20f1dc3c",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3506|069aafc01e718cacde584a6f3bb3df1765696e02b7e2545e217cc5d8ed510031",
+      "sourceIdentifier": "/us/usc/t44/s3506",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3506/"
+    },
+    {
+      "sourceTreeSha256": "cad2c63217c700462ffd0e8277e6193efd7ffec99715b7901c86401e19cf0d99",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3507|cda288fa90094e4ff3b9d446df7b97073f8a44d36cf6747e93e74bbec83d4f7e",
+      "sourceIdentifier": "/us/usc/t44/s3507",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3507/"
+    },
+    {
+      "sourceTreeSha256": "b57c69e0655c3aeb696f0ab629ffd6a6745e4986f76350c39b5365110d957414",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3508|ce1413ab25a946d1b934b0e830eaec502a7cf88fc4d64c4b4b9b09a6718ec5b6",
+      "sourceIdentifier": "/us/usc/t44/s3508",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3508/"
+    },
+    {
+      "sourceTreeSha256": "0e54ddc0b9b1b7974929723e21928b1a0e8e35a5427a5ab41a3f0b8a21447568",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3509|56ce2389d2d99b57cd9fd7bbd4f2a57da4140693219c40c66dc272c1c29c1701",
+      "sourceIdentifier": "/us/usc/t44/s3509",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3509/"
+    },
+    {
+      "sourceTreeSha256": "74088e25f1d72ae0459aa852cff5da03cd698fe1f8b45a3568a779115a0861a2",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3510|8a74ddb607cbc07e5ff075cb6fc8953bb41904a438c3ee34ff8116c4e699b192",
+      "sourceIdentifier": "/us/usc/t44/s3510",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3510/"
+    },
+    {
+      "sourceTreeSha256": "7310af66d90b4a741b9c2bacd3fde5181c5f8b2f5d5f1e5045c342f2e2dd5625",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3511|e18d27e96f92e94f8f1b65b3f39bacfecb730c6a2947b015ddb548d576cf2f67",
+      "sourceIdentifier": "/us/usc/t44/s3511",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3511/"
+    },
+    {
+      "sourceTreeSha256": "114a70dc14d68a411bfd285aabd99d7d33527a585e726ba844f07ecd655e3c46",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3512|af650167e19f12b930996e19c004f14f08fe0d9993a5c96cc4ff9f7d86a5f0dd",
+      "sourceIdentifier": "/us/usc/t44/s3512",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3512/"
+    },
+    {
+      "sourceTreeSha256": "ed2d0a8c3b7ad57589b68e3c7bc22f6fd8cd961f78fd4bd353274ec5cbdfe952",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3513|5c4e470e96316910eddac771ddc592ab95bcfdb335e6d260e8afbbdfb4bee954",
+      "sourceIdentifier": "/us/usc/t44/s3513",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3513/"
+    },
+    {
+      "sourceTreeSha256": "a9f9159ec9fcf9119719609f15f1f2829a83a28711baf57702dd40a2ba10856e",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3514|4d049670a0f37279f3ef357a72d5805426058ba473c7a298b780517e52c96852",
+      "sourceIdentifier": "/us/usc/t44/s3514",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3514/"
+    },
+    {
+      "sourceTreeSha256": "ad0825d4ee5bc546bbf77646648dd882e7123b5dda13cc2d37b68931f634f1e6",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3515|f2ea1d1a124168cbfa6f692f933bc9578d0e65e14f951726ec327d8a22dc3111",
+      "sourceIdentifier": "/us/usc/t44/s3515",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3515/"
+    },
+    {
+      "sourceTreeSha256": "ae6d6ab8f3780575fe36a9d88d9704e671b1df048bacccd82cb8471b1381ad4b",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3516|ed3b6f60cac6604883a4a5af90dce3dc763cc50e9e9b2c6edb46973dec6c561a",
+      "sourceIdentifier": "/us/usc/t44/s3516",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3516/"
+    },
+    {
+      "sourceTreeSha256": "d27fabaaff5bd9e6292ff932f984f0e9000cacc1a088ff280b96784faa24ee50",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3517|caa8996f6c88a36d3ecad4c7fb937341d17186f34f9ef4077c646abddf1a2be3",
+      "sourceIdentifier": "/us/usc/t44/s3517",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3517/"
+    },
+    {
+      "sourceTreeSha256": "3ef9481eb402e5b02e1f934a29c44af19bb41e2192d551f082e628c77ed09926",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3518|90d20bdfb9b49006f34357d2c18da2c0030e0aa021e96c62b5b0bea2a5ad5ab6",
+      "sourceIdentifier": "/us/usc/t44/s3518",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3518/"
+    },
+    {
+      "sourceTreeSha256": "488aa70d679382575ddf4d887fea9a2630ca15b2ada7cca67b7a83a2b0cdbcc9",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3519|f585bf47bf0abc2908e91ff9e291ef0e20a759f0afb74702304f9a09f7ff4f4b",
+      "sourceIdentifier": "/us/usc/t44/s3519",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3519/"
+    },
+    {
+      "sourceTreeSha256": "577a2fad84ddfb06c0e0b9c0c98462b0195a7b858f3aaadf85a6941f7247882a",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3520|4f3f574b0d6d8a52546e7241e722c75e23e8848c2a71838f9d8e2f3bd75e7c5b",
+      "sourceIdentifier": "/us/usc/t44/s3520",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3520/"
+    },
+    {
+      "sourceTreeSha256": "c288f87986912de4eaaa851a08029e722636811ac2e3db7a5811b0eae378c099",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3520A|a4cd53abd38d81a23ecacdf7115b3e5a6c041392fe261c3417080c037723f397",
+      "sourceIdentifier": "/us/usc/t44/s3520A",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3520A/"
+    },
+    {
+      "sourceTreeSha256": "8aa991595a92342f0960d54b8190ebf426f7beff3cb34055e9da4c6385064f72",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3521|ba4a52c4d70dd337dfa4cefc0d357cb777d0c16dd2b0486bfb161410df8b2dc3",
+      "sourceIdentifier": "/us/usc/t44/s3521",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3521/"
+    },
+    {
+      "sourceTreeSha256": "b5132e05b1a408ec9d7709d88fafb5e1b5b17c6f97dc792e3da68343ee73aacc",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3551|a39e5de8a668047421d16e4bf2d90f5fc29f78c1de5a0bdfca0a61f2ed19d840",
+      "sourceIdentifier": "/us/usc/t44/s3551",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3551/"
+    },
+    {
+      "sourceTreeSha256": "9e92cab368ea6482e0da5ffe2dcde0e00d9434b3825745d50e3ab75a8c18c364",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3552|0b8faac18c620136d4c2d8595d7e2e76b249bc63a529e97ed1af0a562ee44380",
+      "sourceIdentifier": "/us/usc/t44/s3552",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3552/"
+    },
+    {
+      "sourceTreeSha256": "a906f810005c23220bd1126e4587648053bc43133cbeb4dd5edc6cb19632950d",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3553|2b37887073b4433d830db7af987eb5e4593282c77b187e6dd887208404654868",
+      "sourceIdentifier": "/us/usc/t44/s3553",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3553/"
+    },
+    {
+      "sourceTreeSha256": "0f99ed003047ea50d14195f3e269c5bf54d05411a5fd6db813ca647c28e2d59b",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3554|7d248f3019a9b90f394d372eeecc3232629230094c87d0a4306270738c9bfb82",
+      "sourceIdentifier": "/us/usc/t44/s3554",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3554/"
+    },
+    {
+      "sourceTreeSha256": "6c118d50560af218932b598314dc6c02057b140bf535b8ba505969fe4441af12",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3555|a5f78bd3f7d11031980500d0853e5732ce06ecc79fd753e691b7036cfe4f1216",
+      "sourceIdentifier": "/us/usc/t44/s3555",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3555/"
+    },
+    {
+      "sourceTreeSha256": "916b3d633fabc19ea33685a4bea08791171c6d24da85567ac2e84ffbb2f7417d",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3556|dd92f9306113f98d29daf1ecbeb5c9ad1b226520b0df3b04a8a784e6da5ebca9",
+      "sourceIdentifier": "/us/usc/t44/s3556",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3556/"
+    },
+    {
+      "sourceTreeSha256": "8b25657a002d5a949c0c0030bc73e8cb20abeafe3c89118f66a1fe500663e47b",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3557|195e1a62da2f44e1cbc8f62794aca2125fd672e6b831e6d8e0a153c988771b1f",
+      "sourceIdentifier": "/us/usc/t44/s3557",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3557/"
+    },
+    {
+      "sourceTreeSha256": "6ad28d203853d23d33af10244087b84be4486c4635eb98cbdb8167ef424b75c9",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3558|17df08a90d8f1555182debd9f89b0d6d4ddc523ae4bae1859b02cfce72713cd7",
+      "sourceIdentifier": "/us/usc/t44/s3558",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3558/"
+    },
+    {
+      "sourceTreeSha256": "ae424270c8a86e86124abbb9ad9fa201d5c14c229c1c420361b1c02a170545e2",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3559|4f768bda31ea2fe597f4e2fb5d242219a85cd5b58f38037f7a8e1a18b9d0636d",
+      "sourceIdentifier": "/us/usc/t44/s3559",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3559/"
+    },
+    {
+      "sourceTreeSha256": "e74a353929dbd89f6854ab92b59af3a80a6a47c0dd55c4a718f87121106932f1",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3561|886158f372087267c4aa72c2b8e2b8b2787676055de3058f50bee826c3dac831",
+      "sourceIdentifier": "/us/usc/t44/s3561",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3561/"
+    },
+    {
+      "sourceTreeSha256": "a2eaabe16cb8725c941c6e0605867c04a74287f2f4feedfd1d8dea60120fc3a7",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3562|711c207bcf36aa652e471c94a66d46f8dbd1961437f6ff04f52fea2025390391",
+      "sourceIdentifier": "/us/usc/t44/s3562",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3562/"
+    },
+    {
+      "sourceTreeSha256": "9cc9ccb40b412fa8e862eebd3d56c986eabb939b15ffdbe5895c47a90da8ea2e",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3563|905565f764f8746837b15d8042b5c370673261148bf44b0ae402c7630342f42e",
+      "sourceIdentifier": "/us/usc/t44/s3563",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3563/"
+    },
+    {
+      "sourceTreeSha256": "c550f1ccd9f75f43f1721b2c57785eafe941846036aee1a3cec1aefc3cc27980",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3564|b2237a33e68599c8b66918944be24985295a3c6bfc1f500909011e3d30014ac1",
+      "sourceIdentifier": "/us/usc/t44/s3564",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3564/"
+    },
+    {
+      "sourceTreeSha256": "aa5715ef9376828c60ac58825bb72c19a92684ce11273cc216677fd39a6fbbe3",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3571|4c3a7d21aeea87df532764bf06c5d691f26d76fc9a0a40e1f154d6b96fef71cc",
+      "sourceIdentifier": "/us/usc/t44/s3571",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3571/"
+    },
+    {
+      "sourceTreeSha256": "81146febfd830536cac4c4dd6b3cf30fb058f1ede0679bebe1e20b42a09c5d40",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3572|c89ceac818e8e0112769d335d14198e4e7fd24b1c23fabc55017413fda9ebca9",
+      "sourceIdentifier": "/us/usc/t44/s3572",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3572/"
+    },
+    {
+      "sourceTreeSha256": "17cc1aa00edf642a241a6712a835787e94ff17ac9ce2b4aca8ae89f932b9f085",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3575|d2347e6856014bab193e41ca461ce9648ad65949752dbe1b73c156a855545b1f",
+      "sourceIdentifier": "/us/usc/t44/s3575",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3575/"
+    },
+    {
+      "sourceTreeSha256": "387c04b1a5be1858043085e96603b75ec19d07c275ef6aa6f48ab8bed4e68bbe",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3576|06798e5a0fc7dbf2785a4bb6c18b4f2a25b89124b72304e3e9f4f5ad800ee569",
+      "sourceIdentifier": "/us/usc/t44/s3576",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3576/"
+    },
+    {
+      "sourceTreeSha256": "3afad25c3035c586c269317e46bef8b1a1704fe16bf164e4cff572b6af3690df",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3581|b2ff606d3d1e51c871e0b384abef2ffc65a1e471ab7c54ed4860ad6af586231a",
+      "sourceIdentifier": "/us/usc/t44/s3581",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3581/"
+    },
+    {
+      "sourceTreeSha256": "a2b3f8feaf6375112246cb201a8060fde47593a86ae6069caa98d0377e8d5be5",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3582|ba6a37c4f1f2494d24625e872250b217b968e7e8f8265f9bac2373cc3fc1161d",
+      "sourceIdentifier": "/us/usc/t44/s3582",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3582/"
+    },
+    {
+      "sourceTreeSha256": "360de0d9c06b612de7959f6e325539721dced644c7d0997fa4f723344e2ca6d6",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3583|a847bcf147b5d76342b333ed14d34b4e2a2af7b9265727c9fe4d3604507f01e1",
+      "sourceIdentifier": "/us/usc/t44/s3583",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3583/"
+    },
+    {
+      "sourceTreeSha256": "d4577d7a2823361fa88cf1300a9adff413e33ee29d32da89f917d67f15d9a288",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3601|85a553ea2b6af7aa1ad489fe44cb4440d2d078332ebc12f486bcda51326f9437",
+      "sourceIdentifier": "/us/usc/t44/s3601",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3601/"
+    },
+    {
+      "sourceTreeSha256": "d193a28a0e25cc94091fd50422769c342471bc13e1357789b0b47e96cf402bd9",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3602|fafd2d4baaaa46723ef997b374947236e6c3902bbcf0a93dc01106db8c027fc9",
+      "sourceIdentifier": "/us/usc/t44/s3602",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3602/"
+    },
+    {
+      "sourceTreeSha256": "7921772997cb6f1a2f4f7065f9daff1703e437f212dc4c8fdbd8f03cd4144ef6",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3603|be90c7fc43d689fe45d4986a3f3bd660bd32955d8db5843c7bf6a8d4eae2a2d7",
+      "sourceIdentifier": "/us/usc/t44/s3603",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3603/"
+    },
+    {
+      "sourceTreeSha256": "6eb4748642b73ab5aedd048e420ebaf36097b4a9ca67411e67c78551b5ff2108",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3604|13e307b7ae3fe47ff53093607663d0832659e8c6c9a0dde391ac7b7432088226",
+      "sourceIdentifier": "/us/usc/t44/s3604",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3604/"
+    },
+    {
+      "sourceTreeSha256": "46c082a7705c81ac1090982fd84cecc174eed6e77ad4cf29a3d5f1a29bd79c9e",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3605|d43ae24539ca0fa0f82072fe6cafbedf634c48b19def5aa85d46be08f6300e58",
+      "sourceIdentifier": "/us/usc/t44/s3605",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3605/"
+    },
+    {
+      "sourceTreeSha256": "94cde01e4e4db1044e8e69ae5f0c12de04bbce63aa1478170defc7e7b3de92d7",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3606|2321c39a695dafbd3b06467868c42511b259a7fe3ebaf1b16bc0ca638d38ddc7",
+      "sourceIdentifier": "/us/usc/t44/s3606",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3606/"
+    },
+    {
+      "sourceTreeSha256": "eff58cdaa956610c075a90c6ced8d9933407dd0738950e619bed0aee7ea13902",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3607|2e649be5020de2213a5faed09dbf85fe3cd3fe8853e9c391744ac6dadd05f326",
+      "sourceIdentifier": "/us/usc/t44/s3607",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3607/"
+    },
+    {
+      "sourceTreeSha256": "617e71918b194e98db94ba62047380495c48117b8d01f08a0a259d4b726ad557",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3608|93c9f91080aa52fb656248f31e57f2d7c55b55be8c8467b1583288d1cdc2b1e7",
+      "sourceIdentifier": "/us/usc/t44/s3608",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3608/"
+    },
+    {
+      "sourceTreeSha256": "b16c8b9aa4537bda539720e6ac6bb86e0c05fc960466729d133ff40dc6166303",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3609|9babb65aa25e22f6ec6fbe25c8a76c71f681099db751eca149e35f250c2eaa8b",
+      "sourceIdentifier": "/us/usc/t44/s3609",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3609/"
+    },
+    {
+      "sourceTreeSha256": "c28d92ea64df9865213f68dc864a2d875b270b30157f31b2fa30998f2d4accd8",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3610|1e5845ab82d89524916ef5ca60e7d7187ee97258c365796842d23d398754ad7f",
+      "sourceIdentifier": "/us/usc/t44/s3610",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3610/"
+    },
+    {
+      "sourceTreeSha256": "57804220478b7b1e2a25a2c0a798ddbb0726e0faa7353150f7f6231b96a8dd87",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3611|b17f84b4285f9cdf143263ac8d27f5453e45406a8e88209f1d75e9ce1aec15c7",
+      "sourceIdentifier": "/us/usc/t44/s3611",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3611/"
+    },
+    {
+      "sourceTreeSha256": "281e641d7ff66ab1ec8a12d60abadb954d35afe80e7199d66d4c13c781c09727",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3612|839a5b0292b3889c400a655979a829ff7b798f941aa9180579f0e428183ddd3b",
+      "sourceIdentifier": "/us/usc/t44/s3612",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3612/"
+    },
+    {
+      "sourceTreeSha256": "b6758ccb1281a4e80cb5f169e72d72bf1fad48dc9044f0d54ce032d4108b59c9",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3613|20b1e510efb6f18e20f8373038680aa2f422792507b54c93afe29290d2efe51e",
+      "sourceIdentifier": "/us/usc/t44/s3613",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3613/"
+    },
+    {
+      "sourceTreeSha256": "46ed9ab116b142e8fd0732d10563cd6ae3958f3ce3ce7e6e7daa010d98046f0e",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3614|f285b8760dc00fc8ad750559f8034a9ea63b6e3e26f31050aae268be1ccc6b57",
+      "sourceIdentifier": "/us/usc/t44/s3614",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3614/"
+    },
+    {
+      "sourceTreeSha256": "0ff8c7645d9287c44949a0952558b323de23f114782cb6c1ca61394813b540d1",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3615|6e2b238c6cd34cecf7a0e21a6bd197ca5950775a761d88dac8d4e3d160701a18",
+      "sourceIdentifier": "/us/usc/t44/s3615",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3615/"
+    },
+    {
+      "sourceTreeSha256": "55403048db898e123acb5f41582e2353949e42c421159af117b835d513020592",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3616|bbfd26f8facc171780bc16b98d7c7b37d3491f9dd8a3f1a746dec7cbc48c6d7a",
+      "sourceIdentifier": "/us/usc/t44/s3616",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3616/"
+    },
+    {
+      "sourceTreeSha256": "b7fd7307eeb30fb85a99d17afb7d448027af75fd9663e9cfdddf6d0bdb9923b6",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3701|747647867e0c19d34f92390e881cf54c7e960cbaa4a7791144f0122ad0c4df00",
+      "sourceIdentifier": "/us/usc/t44/s3701",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3701/"
+    },
+    {
+      "sourceTreeSha256": "45efe166d3bdaefad3a6aa620c642f60a5ac353a98a246a2555e902b72f554ac",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3702|fa9966717d44aa9d09cd6e83dcb239b402614da670fc92daa6c6fafcd7ac84ee",
+      "sourceIdentifier": "/us/usc/t44/s3702",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3702/"
+    },
+    {
+      "sourceTreeSha256": "79716f1e819f8a0c727a0d397ca0b66f289f3b66031753a796f1621a7306c50b",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3703|90a2992cc867295cd3fde82a0dbfcc7974b5535cabac0ab180ce660e807c5731",
+      "sourceIdentifier": "/us/usc/t44/s3703",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3703/"
+    },
+    {
+      "sourceTreeSha256": "4cd5f6dcd65111ab5abc2cdfcb53a347010dc2d36b7f8be32116c55c51b1615f",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3901|066de5d31fe8bbfb13c5006d4b4d7f46a95f044f82096f7519d4ec40e6049f6c",
+      "sourceIdentifier": "/us/usc/t44/s3901",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3901/"
+    },
+    {
+      "sourceTreeSha256": "430c7d83815f3df00645ee3c6d5a1f8308a2994da21335eb4f17ca4f0e708a26",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3902|ce11f990a563ee5c6914c1e6edc8a73a1ff8805096b863b53229b25e08b2e0cd",
+      "sourceIdentifier": "/us/usc/t44/s3902",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3902/"
+    },
+    {
+      "sourceTreeSha256": "f3a4a987f652ab857ff9439fe4711c7f48e1a7fc7d3b90844608633e295bbd5d",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s3903|58a705457fd1913eb87b0198663719f808f69f4939a967077feccbb4cdabf771",
+      "sourceIdentifier": "/us/usc/t44/s3903",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s3903/"
+    },
+    {
+      "sourceTreeSha256": "3532c014439587637839174bd6dd010601411231fd2f214daaa99664ba2f468f",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s4101|9500bebac9f3256373991c66019924d1e3b371b6a47acd55e8b43d2a98fac102",
+      "sourceIdentifier": "/us/usc/t44/s4101",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s4101/"
+    },
+    {
+      "sourceTreeSha256": "8687218d107ca03e6eaa77c1290a6a3c7428f9a84de235d8fa88c18ee953b900",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s4102|31fe1c484619db9063e51d1f96423c3fe6a395a5086aec39fa5059c316e79c07",
+      "sourceIdentifier": "/us/usc/t44/s4102",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s4102/"
+    },
+    {
+      "sourceTreeSha256": "278b063e719f7238ff01abbc9e4d6528f5a4da8187c958f7ee77ac416e068177",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s4103|51a853786051abee5f930a91ddca255a06913ea14b14920c728618828cc0498f",
+      "sourceIdentifier": "/us/usc/t44/s4103",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s4103/"
+    },
+    {
+      "sourceTreeSha256": "8f6e3cdcb74122a39a87c10969009ac64a59056fea50e98719b63887ee9de309",
+      "sourceSnapshotIdentityKey": "/us/usc/t44/s4104|35c094cfd7f0831aaff42f1c3860f02b4d033995af2c7f965a452d944a4c98fe",
+      "sourceIdentifier": "/us/usc/t44/s4104",
+      "officialURL": "https://uscode.house.gov/us/usc/119-154/t44/s4104/"
+    }
+  ],
+  "approvedOmittedQualifiedTags": []
+}

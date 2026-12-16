@@ -2,27 +2,31 @@
   "schemaVersion": 1,
   "repository": "world-law-us-08",
   "country": "US",
-  "asOf": "2026-12-15T23:19:18.175456+00:00",
+  "asOf": "2026-12-16T00:44:12.802606+00:00",
   "counts": {
-    "distinctCodeSections": 4145,
-    "distinctSourceIdentifiers": 4145,
-    "sourceSnapshotRecords": 4145,
-    "sourceTitlePackages": 2,
-    "codeTitlePackages": 2,
-    "sourceBatchPackages": 2,
+    "distinctCodeSections": 4505,
+    "distinctSourceIdentifiers": 4505,
+    "sourceSnapshotRecords": 4505,
+    "sourceTitlePackages": 3,
+    "codeTitlePackages": 3,
+    "sourceBatchPackages": 4,
     "appendixPackages": 0,
     "compiledActSections": 0,
     "federalCourtRules": 0,
-    "localNormativeBodyDocuments": 4143,
+    "localNormativeBodyDocuments": 4503,
     "sourceExcerptDocuments": 2,
     "tableExcerptDocuments": 2,
     "figureExcerptDocuments": 0,
-    "localLawDocuments": 4145,
-    "localHtmlPages": 4161,
-    "sitemapUrls": 4161,
-    "immutableReleaseSitemapURLs": 4155,
-    "sourcePositionOmissions": 8085,
-    "normativeTablesOmittedAtSourcePositions": 5
+    "localLawDocuments": 4505,
+    "localHtmlPages": 4531,
+    "sitemapUrls": 4531,
+    "immutableReleaseSitemapURLs": 4525,
+    "sourcePositionOmissions": 8834,
+    "normativeTablesOmittedAtSourcePositions": 5,
+    "sourceOwnedOmissionDocuments": 8,
+    "sourceOwnedOmittedMarkers": 11,
+    "sameWordingDistinctContexts": 2,
+    "crossClassificationNavigationAliases": 1
   },
   "immutableReleaseDirectories": [
     {
@@ -54,10 +58,40 @@
       "compiledActSections": 0,
       "federalCourtRules": 0,
       "sitemapURLs": 1177
+    },
+    {
+      "base": "https://nanalab.kr/world-law-us-08/source-releases/us-title43-pl119-154-20261216-special/",
+      "sitemapURL": "https://nanalab.kr/world-law-us-08/source-releases/us-title43-pl119-154-20261216-special/sitemap.xml",
+      "directoryHTMLPaths": {
+        "ko": "source-releases/us-title43-pl119-154-20261216-special/index.html",
+        "en": "source-releases/us-title43-pl119-154-20261216-special/en/index.html",
+        "zh": "source-releases/us-title43-pl119-154-20261216-special/zh/index.html",
+        "es": "source-releases/us-title43-pl119-154-20261216-special/es/index.html"
+      },
+      "sourceSnapshots": 11,
+      "codeSectionSnapshots": 11,
+      "compiledActSections": 0,
+      "federalCourtRules": 0,
+      "sitemapURLs": 16
+    },
+    {
+      "base": "https://nanalab.kr/world-law-us-08/source-releases/us-title44-pl119-154-20261216-batch1/",
+      "sitemapURL": "https://nanalab.kr/world-law-us-08/source-releases/us-title44-pl119-154-20261216-batch1/sitemap.xml",
+      "directoryHTMLPaths": {
+        "ko": "source-releases/us-title44-pl119-154-20261216-batch1/index.html",
+        "en": "source-releases/us-title44-pl119-154-20261216-batch1/en/index.html",
+        "zh": "source-releases/us-title44-pl119-154-20261216-batch1/zh/index.html",
+        "es": "source-releases/us-title44-pl119-154-20261216-batch1/es/index.html"
+      },
+      "sourceSnapshots": 349,
+      "codeSectionSnapshots": 349,
+      "compiledActSections": 0,
+      "federalCourtRules": 0,
+      "sitemapURLs": 354
     }
   ],
-  "sourceFamily": "OLRC-USLM-nonpositive-law-code-sections",
-  "sourceScope": "Original English Title42 and43 snapshots. Each immutable release retains its own dated source/reuse review. Verified original English federal legal wording and factual Code identification from the official OLRC non-positive-law Title43 compilation Online@119-154. Each admitted source own body,heading and credit matches the actual official source under the recorded source-specific comparison review. Exact four named sources have a single law-citation en-dash/hyphen presentation difference in the official HTML; only those bound reference tokens were compared as recorded. One named source heading contains a linked editorial footnote; its exact note and anchor were separately bound for heading comparison. Original XML,Code identifiers,numbers and rendered legal words are unchanged. Two sources are explicitly partial text-only reproductions with five tables omitted at their original source positions; they are not unabridged. Notes,media and factual credits are excluded from the legal body at marked source positions,with supplied credits displayed separately. The exact49 land/permit/proprietary-information lexical contexts and121 older federal source-credit cases were reviewed against official government reuse/source-credit explanations. No outside private works,standards,licensed datasets or annotations are licensed or incorporated. Raw complete ZIP/XML stay private;link the official archive and record complete hashes. The title is not asserted enacted as a whole. Underlying credits/dates,release-point,creation and retrieval remain separate;no individual commencement,current legal force or completeness is certified. Existing originals/history remain unchanged. No human legal-review or search-indexing guarantee.",
+  "sourceFamily": "OLRC-USLM-Code-sections",
+  "sourceScope": "Original English Code snapshots;menu languages do not translate legal bodies. Title44 is positive law;Titles42/43 are non-positive-law compilations. Source credits,XML creation,release and retrieval dates remain separate. Notes and media are omitted at marked source positions. Individual commencement and current legal force are not certified.",
   "sourceReleaseScopes": [
     {
       "base": "https://nanalab.kr/world-law-us-08/source-releases/us-title42-pl119-154-20261216-batch4/",
@@ -66,6 +100,14 @@
     {
       "base": "https://nanalab.kr/world-law-us-08/source-releases/us-title43-pl119-154-20261216-batch1/",
       "scope": "Verified original English federal legal wording and factual Code identification from the official OLRC non-positive-law Title43 compilation Online@119-154. Each admitted source own body,heading and credit matches the actual official source under the recorded source-specific comparison review. Exact four named sources have a single law-citation en-dash/hyphen presentation difference in the official HTML; only those bound reference tokens were compared as recorded. One named source heading contains a linked editorial footnote; its exact note and anchor were separately bound for heading comparison. Original XML,Code identifiers,numbers and rendered legal words are unchanged. Two sources are explicitly partial text-only reproductions with five tables omitted at their original source positions; they are not unabridged. Notes,media and factual credits are excluded from the legal body at marked source positions,with supplied credits displayed separately. The exact49 land/permit/proprietary-information lexical contexts and121 older federal source-credit cases were reviewed against official government reuse/source-credit explanations. No outside private works,standards,licensed datasets or annotations are licensed or incorporated. Raw complete ZIP/XML stay private;link the official archive and record complete hashes. The title is not asserted enacted as a whole. Underlying credits/dates,release-point,creation and retrieval remain separate;no individual commencement,current legal force or completeness is certified. Existing originals/history remain unchanged. No human legal-review or search-indexing guarantee."
+    },
+    {
+      "base": "https://nanalab.kr/world-law-us-08/source-releases/us-title43-pl119-154-20261216-special/",
+      "scope": "Verified original English legal wording from the fixed official OLRC non-positive-law Title43 Online@119-154 compilation. Eleven additional Code contexts retain their exact source tree,identifiers,numbers,credits and legal words. Eight documents retain eleven original Code Omitted labels;these source-owned labels are not additional portal omissions and no missing text is reconstructed. One ordinary Omitted lands heading is a land term,not an omission marker. Two appropriation formulas have previously seen wording but distinct supplied acts/programs and deictic chapter/subchapter scopes;they are explicitly linked as independent Code contexts and not counted as new wording. One actual same-act/same-body cross-classification at43USC1471e is retained only as a navigation identity pointing to existing16USC556g full text;no duplicate full-body page or new legal wording is counted. Government text reuse remains scoped to the verified federal wording and factual identification;no private works,standards or datasets are imported. Notes/media are excluded at marked original positions;complete raw archives stay private. No whole-title enactment,current-force,individual commencement,complete national coverage,human legal-review or indexing claim."
+    },
+    {
+      "base": "https://nanalab.kr/world-law-us-08/source-releases/us-title44-pl119-154-20261216-batch1/",
+      "scope": "Original English Title44 positive-law Code snapshots fromOLRC Online@119-154. Positive-lawstatus is a source/codification property,not a claim that this portal is an authoritative promulgation,contains the entire unabridged title,or certifies current force or individual commencement. Only independently matched retained federal legislative wording and factual identification canbe approved;outside publications,nautical products,data assets,Presidential records,private standards,licence instruments andarchival works are not imported or blanket-licensed. Preserve all source words,provided dates,credits andsource-position omission notices."
     }
   ],
   "humanLegalReview": false,

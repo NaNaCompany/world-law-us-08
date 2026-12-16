@@ -1,0 +1,118 @@
+{
+  "passed": true,
+  "checkedAt": "2026-12-16T00:27:25.023402+00:00",
+  "sourceXMLSha256": "1079d3f48b9a46b0129801ce09e6b0e998f8e02526aa270b5723c71db8066e8f",
+  "privateSourcesProjected": 11,
+  "distinctOwnCodeIdentifiers": 11,
+  "distinctRetainedBodyHashesWithinBatch": 11,
+  "newWordingsNotPreviouslyInUSDirectory": 9,
+  "independentSameWordingContexts": 2,
+  "newBodyNonWhitespaceCharacters": 62585,
+  "retainedLeaves": 1546,
+  "sourcePositionOmissions": 28,
+  "sourceOwnedOmissionDocuments": 8,
+  "sourceOwnedOmittedMarkers": 11,
+  "ordinaryLandTermFalsePositive": 1,
+  "sameProvisionNavigationAliases": 1,
+  "negativeCasesRejected": 110,
+  "normativeMedia": 0,
+  "sourceBoundURLAliases": 1,
+  "pinnedRendererSha256": "0dc4ebea5355699db53aa979d7926f705b313111d4817a6b7225d50b250b2e06",
+  "pinsSha256": "20c891db2a66772f8396c76f6732a40b1fa0007c8b755552385dd5c7fb970b30",
+  "originalSourcesOrPublicSitesChanged": false,
+  "newPublicPages": 0,
+  "scope": "Verified original English legal wording from the fixed official OLRC non-positive-law Title43 Online@119-154 compilation. Eleven additional Code contexts retain their exact source tree,identifiers,numbers,credits and legal words. Eight documents retain eleven original Code Omitted labels;these source-owned labels are not additional portal omissions and no missing text is reconstructed. One ordinary Omitted lands heading is a land term,not an omission marker. Two appropriation formulas have previously seen wording but distinct supplied acts/programs and deictic chapter/subchapter scopes;they are explicitly linked as independent Code contexts and not counted as new wording. One actual same-act/same-body cross-classification at43USC1471e is retained only as a navigation identity pointing to existing16USC556g full text;no duplicate full-body page or new legal wording is counted. Government text reuse remains scoped to the verified federal wording and factual identification;no private works,standards or datasets are imported. Notes/media are excluded at marked original positions;complete raw archives stay private. No whole-title enactment,current-force,individual commencement,complete national coverage,human legal-review or indexing claim.",
+  "rightsSources": [
+    {
+      "url": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+      "resolvedURL": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+      "status": 200,
+      "bytes": 26149,
+      "sha256": "63a3e593138f21189461a4a20a8bb86ad726e551e975cdecdbbb6fb02cd106e3",
+      "startedAt": "2026-12-15T23:08:31.453178+00:00",
+      "retrievedAt": "2026-12-15T23:08:31.954197+00:00",
+      "headers": {
+        "Content-Type": "text/html",
+        "Last-Modified": "Mon, 07 Dec 2026 21:21:14 GMT",
+        "ETag": "\"0816de39086dd1:0\""
+      }
+    },
+    {
+      "url": "https://uscode.house.gov/about_code.html",
+      "resolvedURL": "https://uscode.house.gov/about_code.html",
+      "status": 200,
+      "bytes": 8317,
+      "sha256": "bb10d67dc6841c7ed50e99a7df3c8dea4b544421cd773f7f0e14831c6f68010b",
+      "startedAt": "2026-12-15T23:08:31.956782+00:00",
+      "retrievedAt": "2026-12-15T23:08:32.294341+00:00",
+      "headers": {
+        "Content-Type": "text/html",
+        "Last-Modified": "Mon, 07 Dec 2026 21:21:40 GMT",
+        "ETag": "\"0caecf29086dd1:0\""
+      }
+    },
+    {
+      "url": "https://www.govinfo.gov/about/policies",
+      "resolvedURL": "https://www.govinfo.gov/about/policies",
+      "status": 200,
+      "bytes": 64169,
+      "sha256": "d9e3a2f1cb4486ab4ecc4eff640f94f9a9bb8655ca71ff00694b236e7011ad1c",
+      "startedAt": "2026-12-15T23:08:32.296905+00:00",
+      "retrievedAt": "2026-12-15T23:08:32.735557+00:00",
+      "headers": {
+        "Content-Type": "text/html",
+        "Last-Modified": "Tue, 15 Dec 2026 20:28:05 GMT"
+      }
+    },
+    {
+      "url": "https://uscode.house.gov/us/usc/119-154/t1/s204/",
+      "resolvedURL": "https://uscode.house.gov/us/usc/119-154/t1/s204/",
+      "status": 200,
+      "bytes": 17187,
+      "sha256": "15a51c8f84fe9fb05925527c7b8ed2a2bc658d44066f9648ca10058e97cc6109",
+      "startedAt": "2026-12-15T23:08:32.743444+00:00",
+      "retrievedAt": "2026-12-15T23:08:33.122685+00:00",
+      "headers": {
+        "Content-Type": "text/html",
+        "Last-Modified": "Mon, 07 Dec 2026 21:21:00 GMT",
+        "ETag": "\"04615db9086dd1:0\""
+      }
+    },
+    {
+      "url": "https://uscode.house.gov/detailed_guide.html",
+      "resolvedURL": "https://uscode.house.gov/detailed_guide.html",
+      "status": 200,
+      "bytes": 47992,
+      "sha256": "edba8f962107156efcea6754f595b9b13664a86685763514614d9e2d1d16e893",
+      "startedAt": "2026-12-15T23:11:07.609749+00:00",
+      "retrievedAt": "2026-12-15T23:11:07.851321+00:00",
+      "headers": {
+        "Content-Type": "text/html",
+        "Last-Modified": "Mon, 07 Dec 2026 21:21:40 GMT",
+        "ETag": "\"0caecf29086dd1:0\""
+      }
+    },
+    {
+      "url": "https://uscode.house.gov/cite.html",
+      "resolvedURL": "https://uscode.house.gov/cite.html",
+      "status": 200,
+      "bytes": 7059,
+      "sha256": "87268fce942aa83106d63a172de769cbb52283b6da5916116b7609c7ec33d154",
+      "startedAt": "2026-12-15T23:11:07.859658+00:00",
+      "retrievedAt": "2026-12-15T23:11:08.199603+00:00",
+      "headers": {
+        "Content-Type": "text/html",
+        "Last-Modified": "Mon, 07 Dec 2026 21:21:40 GMT",
+        "ETag": "\"0caecf29086dd1:0\""
+      }
+    }
+  ],
+  "machineTranslatedBodies": 0,
+  "rawArchiveCopied": false,
+  "expandedXMLCopied": false,
+  "sourceArchiveURL": "https://uscode.house.gov/download/releasepoints/us/pl/119/154/xml_usc43@119-154.zip",
+  "sourceArchiveSha256": "452374ecc71634632f66eb92ec47711a9df5358fdb7c2922f24435aaec1c5d94",
+  "sourceXMLBytes": 8054067,
+  "sourceXMLMember": "usc43.xml",
+  "humanLegalReview": false
+}

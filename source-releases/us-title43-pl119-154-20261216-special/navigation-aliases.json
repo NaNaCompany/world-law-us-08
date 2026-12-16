@@ -1,0 +1,23 @@
+{
+  "aliases": [
+    {
+      "sourceIdentifier": "/us/usc/t43/s1471e",
+      "title": "43 U.S.C. §1471e — Reimbursement of employee license costs and certification fees",
+      "sourceSnapshotIdentityKey": "/us/usc/t43/s1471e|7ed6fb259f7e4534e19e534976fffdb7f04ba32c7e3d0f3a2343043cb650e087",
+      "sourcePage": "https://uscode.house.gov/us/usc/119-154/t43/s1471e/",
+      "sourceCredit": "(Pub. L. 102–381, title III, § 317, Oct. 5, 1992, 106 Stat. 1417.)",
+      "retainedBodySHA256": "1081e7a65168212e4468d7477938de01f6033cb4af4f7606ff0ac9a4ae297ea9",
+      "relationship": "cross-classified-same-legislative-provision",
+      "targetSourceIdentifier": "/us/usc/t16/s556g",
+      "targetCanonicalURL": "https://nanalab.kr/world-law-us-03/world-laws/us-usc-t16-s556g-pl119-154-e99bf7d83026.html",
+      "targetImmutableRepository": "world-law-us-03",
+      "targetImmutableCommit": "4a3287c78e9c845fd82a17ad291fd90570dc90d7",
+      "sameUnderlyingActSectionAndBody": true,
+      "newLegalWordingCounted": false,
+      "newFullBodyPageRequired": false,
+      "navigationLabel": "Also classified at16 U.S.C.§556g;open existing full text or the official43 U.S.C.§1471e source."
+    }
+  ],
+  "newFullBodyPages": 0,
+  "newLegalWordings": 0
+}
