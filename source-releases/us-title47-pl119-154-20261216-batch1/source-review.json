@@ -1,0 +1,119 @@
+{
+  "passed": true,
+  "checkedAt": "2026-12-16T05:14:09.330816+00:00",
+  "sourceXMLSha256": "0e1cf9eb1170325a354e9cd386ccc0c95ae2ad6360579f086e386ac36594af0f",
+  "privateSourcesProjected": 403,
+  "distinctOwnCodeIdentifiers": 403,
+  "newWordingsNotPreviouslyInUSDirectory": 403,
+  "sameWordingContextDocuments": 0,
+  "additionalContextsBeyondWordingHashes": 0,
+  "sourceOwnedOmissionDocuments": 10,
+  "sourceOwnedOmittedMarkers": 14,
+  "distinctRetainedBodyHashes": 403,
+  "newBodyNonWhitespaceCharacters": 1530776,
+  "retainedLeaves": 41734,
+  "sourcePositionOmissions": 789,
+  "negativeCasesRejected": 4030,
+  "allActualSourceOmissionPartitionsChecked": true,
+  "allOwnOfficialBodyHeadingCreditMatched": true,
+  "originalSourceOrExistingRepositoriesChanged": false,
+  "normativeMedia": 0,
+  "sourceBoundURLAliases": 3,
+  "pinnedRendererSha256": "44269d978b37aef43d409a465fc8fdb6c140969b678f0b99f3d832f537899e19",
+  "pinsSha256": "100aa20b0beaeeec262859451aec903a1ae7281ad8bbe1207e7d49a915d2a5ae",
+  "newPublicPages": 0,
+  "scope": "Verified original English federal legislative wording and factual identification from OLRC Title47 Online@119-154. The actual XML records positiveLaw=no and creation2026-10-27T11:50:50. All403 nonempty Code contexts were independently matched to their own official heading,body andprovided credit. Ten exact source-bound citation cases contain12 en-dash/hyphen presentation differences in supplied Repealed labels;comparison only,with exact body-reference paths pinned andoriginal punctuation andlabels retained. All403 wordings are distinct andnot previously present in the checked root/eightUS storage registries. Ten documents preserve14 source-owned Omitted/omitted labels,including grouped ranges;two ordinary operative uses of omitted are separately reviewed andnot flagged as missing provisions. Seventy-five exact contextual reviews distinguish53 licence/authorization contexts and22 private-material references;no external standards,software,programmes,confidential records orother third-party assets are imported. Section354 preserves its ownCode identity anddifferent supplied underlying Act section355(formerly354),with the exact legacy Reorganization Plan credit;no whole-section commencement is inferred. All148 known item/level/subitem nodes retain their exact original attributes,hierarchy andtext without a vocabulary waiver. Notes,figures,tables andformulas are excluded at marked source positions;no normative media nodes occur in this batch. Credits are separate. RawZIP/XML remain private. Underlying dates,XML creation,release-point and retrieval remain distinct. No whole-title enactment finding,individual commencement,current-force,national completeness,human legal-review orsearch-indexing guarantee.",
+  "rightsSources": [
+    {
+      "url": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+      "resolvedURL": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+      "status": 200,
+      "bytes": 26149,
+      "sha256": "63a3e593138f21189461a4a20a8bb86ad726e551e975cdecdbbb6fb02cd106e3",
+      "startedAt": "2026-12-16T04:58:10.661663+00:00",
+      "retrievedAt": "2026-12-16T04:58:11.312802+00:00",
+      "headers": {
+        "Content-Type": "text/html",
+        "Last-Modified": "Mon, 07 Dec 2026 21:21:14 GMT",
+        "ETag": "\"0816de39086dd1:0\""
+      }
+    },
+    {
+      "url": "https://uscode.house.gov/about_code.html",
+      "resolvedURL": "https://uscode.house.gov/about_code.html",
+      "status": 200,
+      "bytes": 8317,
+      "sha256": "bb10d67dc6841c7ed50e99a7df3c8dea4b544421cd773f7f0e14831c6f68010b",
+      "startedAt": "2026-12-16T04:58:11.315905+00:00",
+      "retrievedAt": "2026-12-16T04:58:11.507943+00:00",
+      "headers": {
+        "Content-Type": "text/html",
+        "Last-Modified": "Mon, 07 Dec 2026 21:21:40 GMT",
+        "ETag": "\"0caecf29086dd1:0\""
+      }
+    },
+    {
+      "url": "https://www.govinfo.gov/about/policies",
+      "resolvedURL": "https://www.govinfo.gov/about/policies",
+      "status": 200,
+      "bytes": 64169,
+      "sha256": "d9e3a2f1cb4486ab4ecc4eff640f94f9a9bb8655ca71ff00694b236e7011ad1c",
+      "startedAt": "2026-12-16T04:58:11.510620+00:00",
+      "retrievedAt": "2026-12-16T04:58:11.917439+00:00",
+      "headers": {
+        "Content-Type": "text/html",
+        "Last-Modified": "Tue, 15 Dec 2026 20:28:05 GMT"
+      }
+    },
+    {
+      "url": "https://uscode.house.gov/us/usc/119-154/t1/s204/",
+      "resolvedURL": "https://uscode.house.gov/us/usc/119-154/t1/s204/",
+      "status": 200,
+      "bytes": 17187,
+      "sha256": "15a51c8f84fe9fb05925527c7b8ed2a2bc658d44066f9648ca10058e97cc6109",
+      "startedAt": "2026-12-16T04:58:11.925279+00:00",
+      "retrievedAt": "2026-12-16T04:58:12.374502+00:00",
+      "headers": {
+        "Content-Type": "text/html",
+        "Last-Modified": "Mon, 07 Dec 2026 21:21:00 GMT",
+        "ETag": "\"04615db9086dd1:0\""
+      }
+    },
+    {
+      "url": "https://uscode.house.gov/detailed_guide.html",
+      "resolvedURL": "https://uscode.house.gov/detailed_guide.html",
+      "status": 200,
+      "bytes": 47992,
+      "sha256": "edba8f962107156efcea6754f595b9b13664a86685763514614d9e2d1d16e893",
+      "startedAt": "2026-12-16T05:04:06.749474+00:00",
+      "retrievedAt": "2026-12-16T05:04:07.062424+00:00",
+      "headers": {
+        "Content-Type": "text/html",
+        "Last-Modified": "Mon, 07 Dec 2026 21:21:40 GMT",
+        "ETag": "\"0caecf29086dd1:0\""
+      }
+    },
+    {
+      "url": "https://uscode.house.gov/cite.html",
+      "resolvedURL": "https://uscode.house.gov/cite.html",
+      "status": 200,
+      "bytes": 7059,
+      "sha256": "87268fce942aa83106d63a172de769cbb52283b6da5916116b7609c7ec33d154",
+      "startedAt": "2026-12-16T05:04:07.070779+00:00",
+      "retrievedAt": "2026-12-16T05:04:07.160137+00:00",
+      "headers": {
+        "Content-Type": "text/html",
+        "Last-Modified": "Mon, 07 Dec 2026 21:21:40 GMT",
+        "ETag": "\"0caecf29086dd1:0\""
+      }
+    }
+  ],
+  "machineTranslatedBodies": 0,
+  "rawArchiveCopied": false,
+  "expandedXMLCopied": false,
+  "sourceArchiveURL": "https://uscode.house.gov/download/releasepoints/us/pl/119/154/xml_usc47@119-154.zip",
+  "sourceArchiveSha256": "578d5b69dda59cd54ce7ae5c1080149b51309e8b3cb5294cc9f7f0b3dbc90d82",
+  "sourceXMLBytes": 6044658,
+  "sourceXMLMember": "usc47.xml",
+  "humanLegalReview": false
+}

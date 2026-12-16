@@ -2,32 +2,32 @@
   "schemaVersion": 1,
   "repository": "world-law-us-08",
   "country": "US",
-  "asOf": "2026-12-16T03:16:47.629624+00:00",
+  "asOf": "2026-12-16T05:16:47.694720+00:00",
   "counts": {
-    "distinctCodeSections": 5722,
-    "distinctSourceIdentifiers": 5722,
-    "sourceSnapshotRecords": 5722,
-    "sourceTitlePackages": 5,
-    "codeTitlePackages": 5,
-    "sourceBatchPackages": 6,
+    "distinctCodeSections": 6125,
+    "distinctSourceIdentifiers": 6125,
+    "sourceSnapshotRecords": 6125,
+    "sourceTitlePackages": 6,
+    "codeTitlePackages": 6,
+    "sourceBatchPackages": 7,
     "appendixPackages": 0,
     "compiledActSections": 0,
     "federalCourtRules": 0,
-    "localNormativeBodyDocuments": 5716,
+    "localNormativeBodyDocuments": 6119,
     "sourceExcerptDocuments": 6,
     "tableExcerptDocuments": 6,
     "figureExcerptDocuments": 0,
-    "localLawDocuments": 5722,
-    "localHtmlPages": 5758,
-    "sitemapUrls": 5758,
-    "immutableReleaseSitemapURLs": 5752,
-    "sourcePositionOmissions": 11319,
+    "localLawDocuments": 6125,
+    "localHtmlPages": 6166,
+    "sitemapUrls": 6166,
+    "immutableReleaseSitemapURLs": 6160,
+    "sourcePositionOmissions": 12108,
     "normativeTablesOmittedAtSourcePositions": 12,
-    "sourceOwnedOmissionDocuments": 12,
-    "sourceOwnedOmittedMarkers": 15,
+    "sourceOwnedOmissionDocuments": 22,
+    "sourceOwnedOmittedMarkers": 29,
     "sameWordingDistinctContexts": 8,
     "crossClassificationNavigationAliases": 1,
-    "distinctRetainedBodyHashes": 5719,
+    "distinctRetainedBodyHashes": 6122,
     "sameWordingAdditionalContextsBeyondUniqueHashes": 5
   },
   "immutableReleaseDirectories": [
@@ -120,10 +120,25 @@
       "compiledActSections": 0,
       "federalCourtRules": 0,
       "sitemapURLs": 1009
+    },
+    {
+      "base": "https://nanalab.kr/world-law-us-08/source-releases/us-title47-pl119-154-20261216-batch1/",
+      "sitemapURL": "https://nanalab.kr/world-law-us-08/source-releases/us-title47-pl119-154-20261216-batch1/sitemap.xml",
+      "directoryHTMLPaths": {
+        "ko": "source-releases/us-title47-pl119-154-20261216-batch1/index.html",
+        "en": "source-releases/us-title47-pl119-154-20261216-batch1/en/index.html",
+        "zh": "source-releases/us-title47-pl119-154-20261216-batch1/zh/index.html",
+        "es": "source-releases/us-title47-pl119-154-20261216-batch1/es/index.html"
+      },
+      "sourceSnapshots": 403,
+      "codeSectionSnapshots": 403,
+      "compiledActSections": 0,
+      "federalCourtRules": 0,
+      "sitemapURLs": 408
     }
   ],
   "sourceFamily": "OLRC-USLM-Code-sections",
-  "sourceScope": "Original English Code snapshots;menu languages do not translate legal bodies. Title44/46 metadata identify positive law;Titles42/43/45 are non-positive-law compilations. Source credits,XML creation,release and retrieval dates remain separate. Notes and media are omitted at marked source positions. Individual commencement and current legal force are not certified.",
+  "sourceScope": "Original English Code snapshots;menu languages do not translate legal bodies. Title44/46 metadata identify positive law;Titles42/43/45/47 are non-positive-law compilations. Source credits,XML creation,release and retrieval dates remain separate. Notes and media are omitted at marked source positions. Individual commencement and current legal force are not certified.",
   "sourceReleaseScopes": [
     {
       "base": "https://nanalab.kr/world-law-us-08/source-releases/us-title42-pl119-154-20261216-batch4/",
@@ -148,6 +163,10 @@
     {
       "base": "https://nanalab.kr/world-law-us-08/source-releases/us-title46-pl119-154-20261216-batch1/",
       "scope": "Verified original English federal legislative wording and factual identification from OLRC Title46 Online@119-154. The actual XML records positiveLaw=yes andcreation2026-03-26T12:29:26. All1004 nonempty Code contexts were independently matched to their own official heading,body andprovided credit. One exact source-bound citation to Public Law112-141 has two en-dash/hyphen presentation differences in supplied subsection(a)/(c) Repealed labels;comparison only,with original punctuation andlabels retained andno legal wording rewritten. Two explicitly partial text-only sources10304 and53511 omit one table each at original source positions. One pair30910/31106 has identical words but distinct supplied Code identities/chapters andStatutes pages;both contexts are linked andonly1003 different wordings counted. Distinct current applicability orindependent underlying enactments are not inferred. Sixty-two exact licence/credential/authorization contexts andseven proprietary-cargo/accounting/confidentiality/trademark contexts import no actual private assets,credentials,records,reports,contracts orsecrets. Notes,figures,tables andformulas are excluded at marked source positions;credits are displayed separately. Raw ZIP/XML remain private. Underlying dates,XML creation,release-point and retrieval remain distinct. No whole-title enactment finding,individual commencement,current-force,national completeness,human legal-review orsearch-indexing guarantee."
+    },
+    {
+      "base": "https://nanalab.kr/world-law-us-08/source-releases/us-title47-pl119-154-20261216-batch1/",
+      "scope": "Verified original English federal legislative wording and factual identification from OLRC Title47 Online@119-154. The actual XML records positiveLaw=no and creation2026-10-27T11:50:50. All403 nonempty Code contexts were independently matched to their own official heading,body andprovided credit. Ten exact source-bound citation cases contain12 en-dash/hyphen presentation differences in supplied Repealed labels;comparison only,with exact body-reference paths pinned andoriginal punctuation andlabels retained. All403 wordings are distinct andnot previously present in the checked root/eightUS storage registries. Ten documents preserve14 source-owned Omitted/omitted labels,including grouped ranges;two ordinary operative uses of omitted are separately reviewed andnot flagged as missing provisions. Seventy-five exact contextual reviews distinguish53 licence/authorization contexts and22 private-material references;no external standards,software,programmes,confidential records orother third-party assets are imported. Section354 preserves its ownCode identity anddifferent supplied underlying Act section355(formerly354),with the exact legacy Reorganization Plan credit;no whole-section commencement is inferred. All148 known item/level/subitem nodes retain their exact original attributes,hierarchy andtext without a vocabulary waiver. Notes,figures,tables andformulas are excluded at marked source positions;no normative media nodes occur in this batch. Credits are separate. RawZIP/XML remain private. Underlying dates,XML creation,release-point and retrieval remain distinct. No whole-title enactment finding,individual commencement,current-force,national completeness,human legal-review orsearch-indexing guarantee."
     }
   ],
   "humanLegalReview": false,
