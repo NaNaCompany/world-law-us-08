@@ -1,0 +1,119 @@
+{
+  "passed": true,
+  "checkedAt": "2026-12-16T03:14:38.161635+00:00",
+  "sourceXMLSha256": "db066154af87811791e564b58780aa0557f7106327b4912a098bfbd773c259b6",
+  "privateSourcesProjected": 1004,
+  "distinctOwnCodeIdentifiers": 1004,
+  "newWordingsNotPreviouslyInUSDirectory": 1003,
+  "sameWordingContextDocuments": 2,
+  "additionalContextsBeyondWordingHashes": 1,
+  "sourceOwnedOmissionDocuments": 0,
+  "sourceOwnedOmittedMarkers": 0,
+  "distinctRetainedBodyHashes": 1003,
+  "newBodyNonWhitespaceCharacters": 1351754,
+  "retainedLeaves": 49246,
+  "sourcePositionOmissions": 1999,
+  "negativeCasesRejected": 10040,
+  "allActualSourceOmissionPartitionsChecked": true,
+  "allOwnOfficialBodyHeadingCreditMatched": true,
+  "originalSourceOrExistingRepositoriesChanged": false,
+  "normativeMedia": 0,
+  "sourceBoundURLAliases": 0,
+  "pinnedRendererSha256": "4620f2cef0147328a4f8e57450346ade4210b5001f4c1369c75261b8aa51900e",
+  "pinsSha256": "34458fcc8795cffbfa9dc014ccc10f4a2d8212c3f2c34e56cf2d1c0662fae36c",
+  "newPublicPages": 0,
+  "scope": "Verified original English federal legislative wording and factual identification from OLRC Title46 Online@119-154. The actual XML records positiveLaw=yes andcreation2026-03-26T12:29:26. All1004 nonempty Code contexts were independently matched to their own official heading,body andprovided credit. One exact source-bound citation to Public Law112-141 has two en-dash/hyphen presentation differences in supplied subsection(a)/(c) Repealed labels;comparison only,with original punctuation andlabels retained andno legal wording rewritten. Two explicitly partial text-only sources10304 and53511 omit one table each at original source positions. One pair30910/31106 has identical words but distinct supplied Code identities/chapters andStatutes pages;both contexts are linked andonly1003 different wordings counted. Distinct current applicability orindependent underlying enactments are not inferred. Sixty-two exact licence/credential/authorization contexts andseven proprietary-cargo/accounting/confidentiality/trademark contexts import no actual private assets,credentials,records,reports,contracts orsecrets. Notes,figures,tables andformulas are excluded at marked source positions;credits are displayed separately. Raw ZIP/XML remain private. Underlying dates,XML creation,release-point and retrieval remain distinct. No whole-title enactment finding,individual commencement,current-force,national completeness,human legal-review orsearch-indexing guarantee.",
+  "rightsSources": [
+    {
+      "url": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+      "resolvedURL": "https://uscode.house.gov/us/usc/119-154/t17/s105/",
+      "status": 200,
+      "bytes": 26149,
+      "sha256": "63a3e593138f21189461a4a20a8bb86ad726e551e975cdecdbbb6fb02cd106e3",
+      "startedAt": "2026-12-16T03:08:34.665340+00:00",
+      "retrievedAt": "2026-12-16T03:08:35.193616+00:00",
+      "headers": {
+        "Content-Type": "text/html",
+        "Last-Modified": "Mon, 07 Dec 2026 21:21:14 GMT",
+        "ETag": "\"0816de39086dd1:0\""
+      }
+    },
+    {
+      "url": "https://uscode.house.gov/about_code.html",
+      "resolvedURL": "https://uscode.house.gov/about_code.html",
+      "status": 200,
+      "bytes": 8317,
+      "sha256": "bb10d67dc6841c7ed50e99a7df3c8dea4b544421cd773f7f0e14831c6f68010b",
+      "startedAt": "2026-12-16T03:08:35.198783+00:00",
+      "retrievedAt": "2026-12-16T03:08:35.393255+00:00",
+      "headers": {
+        "Content-Type": "text/html",
+        "Last-Modified": "Mon, 07 Dec 2026 21:21:40 GMT",
+        "ETag": "\"0caecf29086dd1:0\""
+      }
+    },
+    {
+      "url": "https://www.govinfo.gov/about/policies",
+      "resolvedURL": "https://www.govinfo.gov/about/policies",
+      "status": 200,
+      "bytes": 64169,
+      "sha256": "d9e3a2f1cb4486ab4ecc4eff640f94f9a9bb8655ca71ff00694b236e7011ad1c",
+      "startedAt": "2026-12-16T03:08:35.397442+00:00",
+      "retrievedAt": "2026-12-16T03:08:35.813260+00:00",
+      "headers": {
+        "Content-Type": "text/html",
+        "Last-Modified": "Tue, 15 Dec 2026 20:28:05 GMT"
+      }
+    },
+    {
+      "url": "https://uscode.house.gov/us/usc/119-154/t1/s204/",
+      "resolvedURL": "https://uscode.house.gov/us/usc/119-154/t1/s204/",
+      "status": 200,
+      "bytes": 17187,
+      "sha256": "15a51c8f84fe9fb05925527c7b8ed2a2bc658d44066f9648ca10058e97cc6109",
+      "startedAt": "2026-12-16T03:08:35.823680+00:00",
+      "retrievedAt": "2026-12-16T03:08:36.240648+00:00",
+      "headers": {
+        "Content-Type": "text/html",
+        "Last-Modified": "Mon, 07 Dec 2026 21:21:00 GMT",
+        "ETag": "\"04615db9086dd1:0\""
+      }
+    },
+    {
+      "url": "https://uscode.house.gov/detailed_guide.html",
+      "resolvedURL": "https://uscode.house.gov/detailed_guide.html",
+      "status": 200,
+      "bytes": 47992,
+      "sha256": "edba8f962107156efcea6754f595b9b13664a86685763514614d9e2d1d16e893",
+      "startedAt": "2026-12-16T03:12:37.973279+00:00",
+      "retrievedAt": "2026-12-16T03:12:38.504547+00:00",
+      "headers": {
+        "Content-Type": "text/html",
+        "Last-Modified": "Mon, 07 Dec 2026 21:21:40 GMT",
+        "ETag": "\"0caecf29086dd1:0\""
+      }
+    },
+    {
+      "url": "https://uscode.house.gov/codification/legislation.html",
+      "resolvedURL": "https://uscode.house.gov/codification/legislation.html",
+      "status": 200,
+      "bytes": 20027,
+      "sha256": "9ba804c5615a3671d758c344c9104e427ae6ebe1b9f4268a71805baa7fe8a426",
+      "startedAt": "2026-12-16T03:13:06.621248+00:00",
+      "retrievedAt": "2026-12-16T03:13:06.916015+00:00",
+      "headers": {
+        "Content-Type": "text/html",
+        "Last-Modified": "Mon, 07 Dec 2026 21:21:40 GMT",
+        "ETag": "\"0caecf29086dd1:0\""
+      }
+    }
+  ],
+  "machineTranslatedBodies": 0,
+  "rawArchiveCopied": false,
+  "expandedXMLCopied": false,
+  "sourceArchiveURL": "https://uscode.house.gov/download/releasepoints/us/pl/119/154/xml_usc46@119-154.zip",
+  "sourceArchiveSha256": "79ff9a2a80797e1e25104aa296eccba8fb41e34005cb21267f596b51b92bbcee",
+  "sourceXMLBytes": 9810460,
+  "sourceXMLMember": "usc46.xml",
+  "humanLegalReview": false
+}
